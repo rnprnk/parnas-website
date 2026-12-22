@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="nl" data-titel="meta.title.index">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parnas: minder systeem, meer kwaliteit, betere zorg</title>
+<meta name="description" content="Parnas maakt de zorg eenvoudiger. Rafini geeft inzicht in de kwaliteit van zorg, Athio signaleert complicaties automatisch.">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="basis.css">
+<link rel="stylesheet" href="top.css">
+<link rel="canonical" href="https://parnas.ai/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#f5f7f6">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Parnas">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:title" content="Parnas: minder systeem, meer kwaliteit, betere zorg">
+<meta property="og:description" content="Parnas maakt de zorg eenvoudiger. Rafini geeft inzicht in de kwaliteit van zorg, Athio signaleert complicaties automatisch.">
+<meta property="og:url" content="https://parnas.ai/">
+<meta property="og:image" content="https://parnas.ai/og-parnas.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="p-index">
+<div class="lijnen" aria-hidden="true"><i></i><i></i></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<symbol id="i-pijl" viewBox="0 0 24 24"><path d="M9 5.5l6.5 6.5L9 18.5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-vink" viewBox="0 0 24 24"><path d="M4.5 12.5l4.8 4.5L19.5 7"/></symbol>
+<symbol id="i-zoek" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l4.5 4.5"/></symbol>
+<symbol id="i-simpel" viewBox="0 0 24 24"><path d="M4 12h15"/><path d="M14 7l5 5-5 5"/></symbol>
+<symbol id="i-zinnig" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8.2 12.3l2.6 2.5 5-5.2"/></symbol>
+<symbol id="i-samen" viewBox="0 0 24 24"><circle cx="9" cy="12" r="5.5"/><circle cx="15" cy="12" r="5.5"/></symbol>
+<symbol id="i-mensen" viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3.2"/><path d="M3.5 19.5c.7-3.3 2.9-5.2 5.5-5.2s4.8 1.9 5.5 5.2"/><circle cx="16.8" cy="9.6" r="2.5"/><path d="M15.6 14.6c2.4-.2 4.3 1.4 4.9 4.4"/></symbol>
+<symbol id="i-geheel" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></symbol>
+<symbol id="i-vergelijk" viewBox="0 0 24 24"><path d="M6 19.5V12M12 19.5V5M18 19.5V10"/></symbol>
+<symbol id="i-oog" viewBox="0 0 24 24"><path d="M2.8 12S6.2 5.8 12 5.8 21.2 12 21.2 12 17.8 18.2 12 18.2 2.8 12 2.8 12z"/><circle cx="12" cy="12" r="2.8"/></symbol>
+<symbol id="i-focus" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1.3" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-groei" viewBox="0 0 24 24"><path d="M4 17l5.2-5.2 3.8 3.2L20 8"/><path d="M15 8h5v5"/></symbol>
+<symbol id="i-klok" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+<symbol id="i-cyclus" viewBox="0 0 24 24"><path d="M19.5 12a7.5 7.5 0 0 1-12.9 5.2"/><path d="M4.5 12a7.5 7.5 0 0 1 12.9-5.2"/><path d="M17.8 3.6v3.6h-3.6"/><path d="M6.2 20.4v-3.6h3.6"/></symbol>
+<symbol id="i-lagen" viewBox="0 0 24 24"><path d="M12 4l8 4.2-8 4.2-8-4.2z"/><path d="M4 12.2l8 4.2 8-4.2"/><path d="M4 16.2l8 4.2 8-4.2"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-schuif" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></symbol>
+<symbol id="i-blok" viewBox="0 0 24 24"><path d="M12 3.5l7.5 4.2v8.6L12 20.5l-7.5-4.2V7.7z"/><path d="M4.8 7.9L12 12l7.2-4.1M12 12v8.3"/></symbol>
+<symbol id="i-omlaag" viewBox="0 0 24 24"><path d="M5.5 9l6.5 6.5L18.5 9"/></symbol>
+<symbol id="i-uit" viewBox="0 0 24 24"><path d="M8 16L16 8M9.5 8H16v6.5"/></symbol>
+</svg>
+  <div class="balk">
+    <a class="merk" href="index.html"><svg class="woordmerk" viewBox="80 -680 3398 938" role="img" aria-label="parnas"><g fill="currentColor"><path transform="translate(0 0)" d="M366 -554Q440 -554 499.5 -519.5Q559 -485 592.5 -421.5Q626 -358 626 -274Q626 -190 592.5 -126.0Q559 -62 499.5 -27.0Q440 8 366 8Q289 8 232.0 -28.5Q175 -65 149 -120V258H80V-546H149V-426Q175 -481 231.5 -517.5Q288 -554 366 -554ZM352 -493Q296 -493 249.5 -466.0Q203 -439 176.0 -389.0Q149 -339 149 -273Q149 -207 176.0 -157.0Q203 -107 249.5 -80.0Q296 -53 352 -53Q410 -53 456.0 -79.5Q502 -106 528.5 -156.5Q555 -207 555 -274Q555 -342 528.5 -391.5Q502 -441 456.0 -467.0Q410 -493 352 -493Z"/><path transform="translate(675 0)" d="M309 -554Q387 -554 443.5 -518.0Q500 -482 525 -426V-546H595V0H525V-121Q499 -65 442.5 -28.5Q386 8 308 8Q234 8 174.5 -27.0Q115 -62 81.5 -126.0Q48 -190 48 -274Q48 -358 81.5 -421.5Q115 -485 174.5 -519.5Q234 -554 309 -554ZM322 -493Q264 -493 218.0 -467.0Q172 -441 145.5 -391.5Q119 -342 119 -274Q119 -207 145.5 -156.5Q172 -106 218.0 -79.5Q264 -53 322 -53Q378 -53 424.5 -80.0Q471 -107 498.0 -157.0Q525 -207 525 -273Q525 -339 498.0 -389.0Q471 -439 424.5 -466.0Q378 -493 322 -493Z"/><path transform="translate(1350 0)" d="M337 -556V-483H318Q242 -483 196.0 -442.0Q150 -401 150 -305V0H80V-546H150V-449Q173 -500 220.5 -528.0Q268 -556 337 -556Z"/><path transform="translate(1712 0)" d="M558 -320V0H489V-312Q489 -401 444.5 -448.0Q400 -495 323 -495Q244 -495 197.0 -445.0Q150 -395 150 -298V0H80V-546H150V-453Q176 -503 225.0 -529.5Q274 -556 336 -556Q434 -556 496.0 -495.5Q558 -435 558 -320Z"/><path transform="translate(2345 0)" d="M309 -554Q387 -554 443.5 -518.0Q500 -482 525 -426V-546H595V0H525V-121Q499 -65 442.5 -28.5Q386 8 308 8Q234 8 174.5 -27.0Q115 -62 81.5 -126.0Q48 -190 48 -274Q48 -358 81.5 -421.5Q115 -485 174.5 -519.5Q234 -554 309 -554ZM322 -493Q264 -493 218.0 -467.0Q172 -441 145.5 -391.5Q119 -342 119 -274Q119 -207 145.5 -156.5Q172 -106 218.0 -79.5Q264 -53 322 -53Q378 -53 424.5 -80.0Q471 -107 498.0 -157.0Q525 -207 525 -273Q525 -339 498.0 -389.0Q471 -439 424.5 -466.0Q378 -493 322 -493Z"/><path transform="translate(3020 0)" d="M48 -154H120Q125 -108 163.5 -79.5Q202 -51 267 -51Q324 -51 356.5 -78.0Q389 -105 389 -145Q389 -173 371.0 -191.0Q353 -209 325.5 -219.5Q298 -230 251 -242Q190 -258 152.0 -274.0Q114 -290 87.5 -321.5Q61 -353 61 -406Q61 -446 85.0 -480.0Q109 -514 153.0 -534.0Q197 -554 253 -554Q341 -554 395.0 -509.5Q449 -465 453 -387H383Q380 -435 345.5 -464.5Q311 -494 251 -494Q198 -494 165.0 -469.0Q132 -444 132 -407Q132 -375 151.5 -354.5Q171 -334 200.0 -322.5Q229 -311 278 -297Q337 -281 372.0 -266.0Q407 -251 432.0 -222.0Q457 -193 458 -145Q458 -101 434.0 -66.5Q410 -32 367.0 -12.0Q324 8 268 8Q174 8 114.5 -35.5Q55 -79 48 -154Z"/></g><path fill="#176b4e" d="M1430 -680H1500V-650H1430Z"/></svg></a>
+    <nav class="nav" data-glij="nav" data-ta="aria-label:ui.nav" aria-label="Hoofdmenu">
+      <a href="index.html" aria-current=page data-pagina><span data-t="nav.home">Home</span></a>
+      <a href="rafini.html"><span data-t="nav.rafini">Rafini</span></a>
+      <a href="athio.html"><span data-t="nav.athio">Athio</span></a>
+      <a href="filosofie.html"><span data-t="nav.filo">Filosofie</span></a>
+      <a href="#contact" data-contact><span data-t="nav.contact">Contact</span></a>
+    </nav>
+    <div class="taal" role="group" data-ta="aria-label:nav.taal" aria-label="Taal">
+      <button type="button" data-taal="nl" aria-pressed="true" lang="nl">nl</button>
+      <button type="button" data-taal="en" aria-pressed="false" lang="en">en</button>
+    </div>
+  </div>
+
+  <main id="top">
+    <section class="opener" id="held" data-ta="aria-label:d.hero.beeld" aria-label="Het woordmerk parnas met de bergen van de Parnassus"><div class="lijnen" aria-hidden="true"><i></i><i></i></div>
+      <div class="beeld" id="logo-beweging" data-scheme="dark" data-horizon="onderkantSmal">
+        <svg class="rv-stage" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false"></svg>
+      </div>
+    </section>
+    <header class="stelling">
+      <h1 data-t="amb.title">Meer ruimte voor verbeteren</h1>
+      <p class="inleiding" data-t="d.intro">Parnas maakt kwaliteit in de zorg eenvoudiger, met twee oplossingen.</p>
+    </header>
+
+    <section class="scene scene-r" id="rafini" data-scene="r">
+      <div class="scene-vast"><div class="lijnen" aria-hidden="true"><i></i><i class="mid"></i><i></i></div>
+        <canvas aria-hidden="true"></canvas>
+        <div class="scene-tekst">
+          <svg class="wm" viewBox="80 -757 2297 765" role="img" aria-label="rafini"><g fill="currentColor"><path d="M337 -556V-483H318Q242 -483 196 -442Q150 -401 150 -305V0H80V-546H150V-449Q173 -500 220.5 -528Q268 -556 337 -556ZM671 -554Q749 -554 805.5 -518Q862 -482 887 -426V-546H957V0H887V-121Q861 -65 804.5 -28.5Q748 8 670 8Q596 8 536.5 -27Q477 -62 443.5 -126Q410 -190 410 -274Q410 -358 443.5 -421.5Q477 -485 536.5 -519.5Q596 -554 671 -554ZM684 -493Q626 -493 580 -467Q534 -441 507.5 -391.5Q481 -342 481 -274Q481 -207 507.5 -156.5Q534 -106 580 -79.5Q626 -53 684 -53Q740 -53 786.5 -80Q833 -107 860 -157Q887 -207 887 -273Q887 -339 860 -389Q833 -439 786.5 -466Q740 -493 684 -493ZM1332 -487H1205V0H1135V-487H1059V-546H1135V-584Q1135 -673 1180.5 -715Q1226 -757 1328 -757V-697Q1260 -697 1232.5 -671Q1205 -645 1205 -584V-546H1332ZM1512 -546V0H1442V-546ZM2149 -320V0H2080V-312Q2080 -401 2035.5 -448Q1991 -495 1914 -495Q1835 -495 1788 -445Q1741 -395 1741 -298V0H1671V-546H1741V-453Q1767 -503 1816 -529.5Q1865 -556 1927 -556Q2025 -556 2087 -495.5Q2149 -435 2149 -320ZM2374 -546V0H2304V-546Z"/><path d="M1439 -644A38 38 0 1 0 1515 -644A38 38 0 1 0 1439 -644Z"/><path d="M2301 -644A38 38 0 1 0 2377 -644A38 38 0 1 0 2301 -644Z"/></g><path fill="#176b4e" d="M1358 -757H1388V-697H1358Z"/></svg>
+          <h2 data-t="raf.title">Kwaliteit, gezien door wie de zorg levert.</h2>
+          <p class="scene-tel"><span class="scene-getal" aria-hidden="true">54</span>
+            <span class="scene-naam" aria-hidden="true"><span class="van"><span data-t="s.r.van">richtlijnen</span></span><span class="naar"><span data-t="s.r.naar">kernthema’s</span> <span data-t="s.uit.zh" data-uit>uit 1200 richtlijnen</span></span></span>
+            <span class="sr" data-t="s.r.beeld">Honderden losse richtlijnen, elk een punt, komen samen in een klein raster van kernthema’s.</span></p>
+          <div class="scene-onder"><div class="wissel" role="group" data-scene-wissel data-ta="aria-label:d.sector" aria-label="Sector">
+              <button type="button" aria-pressed="true" data-van="1200" data-naar="54" data-th-set="zh" data-t="raf.s1">Ziekenhuizen</button>
+              <button type="button" aria-pressed="false" data-van="773" data-naar="37" data-th-set="vv" data-t="raf.s2">VVT</button>
+            </div><a class="knop wit" data-alle href="ziekenhuizen.html#themas"><span data-t="s.alle.zh">Bekijk alle 54 thema’s</span></a><a class="knop rustig" href="rafini.html"><span data-t="knop.meer">Meer informatie</span></a></div>
+        </div>
+        <div class="scene-veld" aria-hidden="true"></div>
+        <p class="scene-thema" aria-hidden="true"></p>
+      </div>
+    </section>
+
+    <section class="scene scene-a" id="athio" data-scene="a">
+      <div class="scene-vast"><div class="lijnen" aria-hidden="true"><i></i><i class="mid"></i><i></i></div>
+        <canvas aria-hidden="true"></canvas>
+        <div class="scene-tekst">
+          <svg class="wm" viewBox="48 -740 2439 748" role="img" aria-label="athio"><g fill="currentColor"><path d="M309 -554Q387 -554 443.5 -518Q500 -482 525 -426V-546H595V0H525V-121Q499 -65 442.5 -28.5Q386 8 308 8Q234 8 174.5 -27Q115 -62 81.5 -126Q48 -190 48 -274Q48 -358 81.5 -421.5Q115 -485 174.5 -519.5Q234 -554 309 -554ZM322 -493Q264 -493 218 -467Q172 -441 145.5 -391.5Q119 -342 119 -274Q119 -207 145.5 -156.5Q172 -106 218 -79.5Q264 -53 322 -53Q378 -53 424.5 -80Q471 -107 498 -157Q525 -207 525 -273Q525 -339 498 -389Q471 -439 424.5 -466Q378 -493 322 -493ZM846 -487V-148Q846 -98 865 -79Q884 -60 932 -60H996V0H921Q847 0 811 -34.5Q775 -69 775 -148V-487H699V-546H775V-650H846V-546H996V-487ZM1589 -320V0H1520V-312Q1520 -401 1475.5 -448Q1431 -495 1354 -495Q1275 -495 1228 -445Q1181 -395 1181 -298V0H1111V-740H1181V-453Q1207 -502 1257.5 -529Q1308 -556 1371 -556Q1433 -556 1482.5 -530Q1532 -504 1560.5 -450.5Q1589 -397 1589 -320ZM1814 -546V0H1744V-546ZM1941 -273Q1941 -358 1977 -421.5Q2013 -485 2075 -519.5Q2137 -554 2214 -554Q2291 -554 2353.5 -519.5Q2416 -485 2451.5 -421.5Q2487 -358 2487 -273Q2487 -189 2451 -125Q2415 -61 2352 -26.5Q2289 8 2212 8Q2135 8 2073.5 -26.5Q2012 -61 1976.5 -124.5Q1941 -188 1941 -273ZM2415 -273Q2415 -345 2387 -394.5Q2359 -444 2313 -468.5Q2267 -493 2213 -493Q2159 -493 2113 -468.5Q2067 -444 2039.5 -394.5Q2012 -345 2012 -273Q2012 -201 2039.5 -151.5Q2067 -102 2112.5 -77.5Q2158 -53 2212 -53Q2266 -53 2312 -77.5Q2358 -102 2386.5 -151.5Q2415 -201 2415 -273Z"/><path d="M1741 -644A38 38 0 1 0 1817 -644A38 38 0 1 0 1741 -644Z"/></g><path fill="#176b4e" d="M775 -710H846V-680H775Z"/></svg>
+          <h2 data-t="ath.title">Minder zoeken. Meer verbeteren.</h2>
+          <p class="scene-tel"><span class="scene-getal" aria-hidden="true">127</span>
+            <span class="scene-naam" aria-hidden="true"><span class="van"><span data-t="s.a.van">dossiers</span></span><span class="naar"><span data-t="s.a.naar">nog te controleren</span></span></span>
+            <span class="sr" data-t="s.a.beeld">Duizenden dossiers, elk een punt. Athio loopt ze na en houdt een korte lijst van 127 over.</span></p>
+          <div class="scene-onder"><a class="scene-bron" href="https://www.antoniusziekenhuis.nl/ai-het-st-antonius-hartcentrum-minder-zoeken-meer-ruimte-voor-verbeteren" target="_blank" rel="noopener"><span data-t="pr.t">St. Antonius Hartcentrum</span><svg class="i" aria-hidden="true"><use href="#i-uit"/></svg></a><a class="knop wit" href="athio.html"><span data-t="knop.meer">Meer informatie</span></a></div>
+        </div>
+        <div class="scene-veld" aria-hidden="true"></div>
+        
+      </div>
+    </section>
+
+    <header class="blokkop" id="ambitie">
+      <h2><span class="voor" data-t="d.f.voor">Onze filosofie.</span> <span data-t="d.f.title">Zes overtuigingen. Eén richting.</span></h2>
+      <p class="inleiding" data-t="amb.p1">Een kwaliteitssysteem heeft uiteindelijk maar één doel: bijdragen aan goede zorg.</p>
+    </header>
+    <div class="richting half" data-richting data-zien>
+      <div class="klim"><svg viewBox="20 20 480 206" role="img" data-ta="aria-label:klim.label" aria-label="" focusable="false"><defs><linearGradient id="klim-v" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#176b4e" stop-opacity=".16"/><stop offset="1" stop-color="#176b4e" stop-opacity="0"/></linearGradient></defs><line class="raster-lijn" x1="20" x2="500" y1="48" y2="48"/><line class="raster-lijn" x1="20" x2="500" y1="92" y2="92"/><line class="raster-lijn" x1="20" x2="500" y1="136" y2="136"/><line class="raster-lijn" x1="20" x2="500" y1="180" y2="180"/><path class="schaduw" d="M44.0 172 C87.2 172 87.2 148 130.4 148 C173.6 148 173.6 126 216.8 126 C260.0 126 260.0 96 303.2 96 C346.4 96 346.4 68 389.6 68 C432.8 68 432.8 34 476.0 34 L476.0 180 L44.0 180 Z" style="--w:1.4s"/><path class="pad" d="M44.0 172 C87.2 172 87.2 148 130.4 148 C173.6 148 173.6 126 216.8 126 C260.0 126 260.0 96 303.2 96 C346.4 96 346.4 68 389.6 68 C432.8 68 432.8 34 476.0 34" pathLength="1"/><circle class="punt" cx="44.0" cy="172" r="5" style="--w:0.30s"/><text class="nr" x="44.0" y="200" style="--w:0.30s">01</text><circle class="punt" cx="130.4" cy="148" r="5" style="--w:0.58s"/><text class="nr" x="130.4" y="200" style="--w:0.58s">02</text><circle class="punt" cx="216.8" cy="126" r="5" style="--w:0.86s"/><text class="nr" x="216.8" y="200" style="--w:0.86s">03</text><circle class="punt" cx="303.2" cy="96" r="5" style="--w:1.14s"/><text class="nr" x="303.2" y="200" style="--w:1.14s">04</text><circle class="punt" cx="389.6" cy="68" r="5" style="--w:1.42s"/><text class="nr" x="389.6" y="200" style="--w:1.42s">05</text><circle class="punt top" cx="476.0" cy="34" r="5" style="--w:1.70s"/><text class="nr" x="476.0" y="200" style="--w:1.70s">06</text><text class="as" x="20" y="222" data-t="klim.van"></text><text class="as" x="500" y="222" text-anchor="end" data-t="klim.naar"></text></svg></div>
+      <ol class="index">
+        <li><a href="filosofie.html#o1" data-punt="1"><span class="nr">01</span><b data-t="f.1.t">Radicaal simpel kwaliteits­systeem</b><span class="sub" data-t="f.1.d">Eenvoud als vertrekpunt.</span><svg class="i" aria-hidden="true"><use href="#i-pijl"/></svg></a></li>
+        <li><a href="filosofie.html#o2" data-punt="2"><span class="nr">02</span><b data-t="f.2.t">Wisdom of the crowd</b><span class="sub" data-t="f.2.d">De kracht van de gezamenlijke praktijkkennis.</span><svg class="i" aria-hidden="true"><use href="#i-pijl"/></svg></a></li>
+        <li><a href="filosofie.html#o3" data-punt="3"><span class="nr">03</span><b data-t="f.3.t">Verbeteren wat er echt toe doet</b><span class="sub" data-t="f.3.d">Van moeten naar willen.</span><svg class="i" aria-hidden="true"><use href="#i-pijl"/></svg></a></li>
+        <li><a href="filosofie.html#o4" data-punt="4"><span class="nr">04</span><b data-t="f.4.t">Van verantwoorden naar verbeteren</b><span class="sub" data-t="f.4.d">Van check naar act.</span><svg class="i" aria-hidden="true"><use href="#i-pijl"/></svg></a></li>
+        <li><a href="filosofie.html#o5" data-punt="5"><span class="nr">05</span><b data-t="f.5.t">Drempelloos verbeteren</b><span class="sub" data-t="f.5.d">Van inzicht naar actie, zonder onnodige tussenstappen.</span><svg class="i" aria-hidden="true"><use href="#i-pijl"/></svg></a></li>
+        <li><a href="filosofie.html#o6" data-punt="6"><span class="nr">06</span><b data-t="f.6.t">Fewer, stronger people</b><span class="sub" data-t="f.6.d">Meer impact met minder capaciteit.</span><svg class="i" aria-hidden="true"><use href="#i-pijl"/></svg></a></li>
+      </ol>
+    </div>
+
+    <div class="slot met-naam half" id="contact">
+      <section class="kaart contact-blok" aria-labelledby="h-con" data-zien>
+        <h2 id="h-con" data-t="con.p">Wilt u een demo of meer weten? Laat uw naam en e-mailadres achter. We nemen contact met u op.</h2>
+        <form id="contact-form" method="post" novalidate>
+          <div class="veld"><label for="c-naam" data-t="con.naam">Naam</label><input id="c-naam" name="naam" type="text" autocomplete="name"><span class="fout" id="f-naam" role="alert"></span></div>
+          <div class="veld"><label for="c-mail" data-t="con.email">E-mail</label><input id="c-mail" name="email" type="email" autocomplete="email"><span class="fout" id="f-mail" role="alert"></span></div>
+          <p hidden><label>Website <input name="website" type="text" tabindex="-1" autocomplete="off"></label></p>
+          <button class="knop" type="submit"><span data-t="con.verstuur">Versturen</span></button>
+          <p class="form-noot" id="form-noot" role="status"></p>
+        </form>
+      </section>
+      <section class="kaart naam" aria-labelledby="h-naam" data-zien>
+        <h2 id="h-naam" data-t="naam.title">Onze naam</h2>
+        <p data-t="naam.p">Geïnspireerd door de Griekse mythologie van Parnas weerspiegelt onze naam ons geloof in de kracht van weloverwogen en doordachte stappen richting vooruitgang.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="voet">
+    <span data-t="voet.klein">© 2026 Parnas. Minder systeem. Meer kwaliteit. Betere zorg.</span>
+  </footer>
+<script>
+var DATA = {"t":{"nl":{"amb.p1":"Een kwaliteitssysteem heeft uiteindelijk maar één doel: bijdragen aan goede zorg.","amb.title":"Meer ruimte voor verbeteren","ath.title":"Minder zoeken. Meer verbeteren.","con.email":"E-mail","con.naam":"Naam","con.p":"Wilt u een demo of meer weten? Laat uw naam en e-mailadres achter. We nemen contact met u op.","con.verstuur":"Versturen","d.f.title":"Zes overtuigingen. Eén richting.","d.f.voor":"Onze filosofie.","d.hero.beeld":"Het woordmerk parnas met de bergen van de Parnassus","d.intro":"Parnas maakt kwaliteit in de zorg eenvoudiger, met twee oplossingen.","d.sector":"Sector","f.1.d":"Eenvoud als vertrekpunt.","f.1.t":"Radicaal simpel kwaliteits­systeem","f.2.d":"De kracht van de gezamenlijke praktijkkennis.","f.2.t":"Wisdom of the crowd","f.3.d":"Van moeten naar willen.","f.3.t":"Verbeteren wat er echt toe doet","f.4.d":"Van check naar act.","f.4.t":"Van verantwoorden naar verbeteren","f.5.d":"Van inzicht naar actie, zonder onnodige tussenstappen.","f.5.t":"Drempelloos verbeteren","f.6.d":"Meer impact met minder capaciteit.","f.6.t":"Fewer, stronger people","fout.email":"Dit adres is niet compleet. Vul het aan, bijvoorbeeld met .nl.","fout.email.leeg":"Vul uw e-mailadres in.","fout.naam":"Vul uw naam in.","klim.label":"Van de inrichting van het kwaliteitssysteem naar de impact op de organisatie, in zes stappen.","klim.naar":"Impact","klim.van":"Inrichting","knop.meer":"Meer informatie","meta.title.index":"Parnas: minder systeem, meer kwaliteit, betere zorg","naam.p":"Geïnspireerd door de Griekse mythologie van Parnas weerspiegelt onze naam ons geloof in de kracht van weloverwogen en doordachte stappen richting vooruitgang.","naam.title":"Onze naam","nav.athio":"Athio","nav.contact":"Contact","nav.filo":"Filosofie","nav.home":"Home","nav.rafini":"Rafini","nav.taal":"Taal","pr.t":"St. Antonius Hartcentrum","raf.s1":"Ziekenhuizen","raf.s2":"VVT","raf.title":"Kwaliteit, gezien door wie de zorg levert.","s.a.beeld":"Duizenden dossiers, elk een punt. Athio loopt ze na en houdt een korte lijst van 127 over.","s.a.naar":"nog te controleren","s.a.van":"dossiers","s.alle.vv":"Bekijk alle 37 thema’s","s.alle.zh":"Bekijk alle 54 thema’s","s.r.beeld":"Honderden losse richtlijnen, elk een punt, komen samen in een klein raster van kernthema’s.","s.r.naar":"kernthema’s","s.r.van":"richtlijnen","s.uit.vv":"uit 773 richtlijnen","s.uit.zh":"uit 1200 richtlijnen","ui.nav":"Hoofdmenu","con.bezig":"Bezig met versturen.","con.ok":"Bedankt. We nemen contact met u op.","con.mis":"Versturen lukt nu niet. Mail ons op andre.klappe@parnas.ai.","voet.klein":"© 2026 Parnas. Minder systeem. Meer kwaliteit. Betere zorg.","vv.th.1":"Indicatiestelling en zorgbehoefte","vv.th.10":"Eenduidige, duidelijke en tijdige communicatie","vv.th.11":"Autonomie en zelfredzaamheid","vv.th.12":"Rechten en plichten","vv.th.13":"Kwaliteit van leven","vv.th.14":"Sociaal netwerk en lotgenotencontact","vv.th.15":"Proactieve zorgplanning en waardig levenseinde","vv.th.16":"Persoonlijke en lichamelijke verzorging","vv.th.17":"Psychosociale zorg","vv.th.18":"Dagbesteding en dagvoorziening","vv.th.19":"Bevoegde en bekwame zorgverleners","vv.th.2":"Mogelijke gezondheidsproblemen en risico’s","vv.th.20":"Duurzaam inzetbare medewerkers","vv.th.21":"Informele zorgverleners","vv.th.22":"Medicatieveiligheid","vv.th.23":"Voedselveiligheid","vv.th.24":"Hygiene en infectiepreventie","vv.th.25":"Onvrijwillige zorg","vv.th.26":"Hulpbronnen en woon- en leefomgeving","vv.th.27":"Veilige woon-, verblijf- en werkomgeving","vv.th.28":"Beschikbaarheid, integriteit en vertrouwelijkheid clientinformatie","vv.th.29":"Toegankelijke, tijdige en passende zorg","vv.th.3":"Zorgplan","vv.th.30":"Zorgaanbod","vv.th.31":"Besturing en leiderschap","vv.th.32":"Samenwerking met externe partijen","vv.th.33":"Personeelssamenstelling en continuiteit","vv.th.34":"Ethiek en cultuur","vv.th.35":"Praktijkgericht en wetenschappelijk onderzoek","vv.th.36":"Leren van complicaties, incidenten, calamiteiten en klachten","vv.th.37":"Leren en verbeteren","vv.th.4":"Veranderende zorgbehoefte","vv.th.5":"Vertrouwde, persoonsgerichte zorg","vv.th.6":"Zorg conform afspraak en wet- en regelgeving","vv.th.7":"Coordinatie van zorg en verantwoordelijkheidsverdeling","vv.th.8":"(Informatie)overdracht","vv.th.9":"Samenwerking en communicatie tussen (informele) zorgverleners","zh.th.1":"Toegankelijkheid en tijdigheid","zh.th.10":"Patiëntparticipatie","zh.th.11":"Patiëntenrechten en -plichten","zh.th.12":"Zorgweigering","zh.th.13":"Donatie","zh.th.14":"Onderzoek, beoordeling en diagnose","zh.th.15":"Zorgplan","zh.th.16":"Herkenning verandering conditie patiënt","zh.th.17":"Monitoring van zorg","zh.th.18":"Sedatie","zh.th.19":"Anesthesie","zh.th.2":"Ziekenhuisopname","zh.th.20":"Chirurgie","zh.th.21":"Transplantatie","zh.th.22":"Transfusie","zh.th.23":"Evidence-based zorgverlening","zh.th.24":"Zorg op maat","zh.th.25":"Kwetsbaarheden patiënt","zh.th.26":"Pijnbehandeling","zh.th.27":"Voeding en voedingstherapie","zh.th.28":"Reanimatie","zh.th.29":"Stervensbegeleiding","zh.th.3":"Patiëntvervoer","zh.th.30":"Bekwame zorgprofessionals","zh.th.31":"Vitale zorgprofessionals","zh.th.32":"Beschikbaarheid patiëntinformatie","zh.th.33":"Integriteit en vertrouwelijkheid patiëntinformatie","zh.th.34":"Laboratoriumservices","zh.th.35":"Radiologieservices","zh.th.36":"Medicatie","zh.th.37":"Infectiepreventie","zh.th.38":"Voedselveiligheid","zh.th.39":"Gebruikt, vies en/of gevaarlijk materiaal","zh.th.4":"Informatieoverdracht bij ontslag, overplaatsing en nazorg","zh.th.40":"Veiligheid en beveiliging","zh.th.41":"Medische technologie en hulpmiddelen","zh.th.42":"Gebouw en techniek","zh.th.43":"Zorgaanbod","zh.th.44":"Besturing","zh.th.45":"Leiderschap","zh.th.46":"Contractering externe partijen","zh.th.47":"Capaciteitsmanagement","zh.th.48":"Ethiek & cultuur","zh.th.49":"Noodsituaties en rampen","zh.th.5":"Verdeling verantwoordelijkheden c.q. hoofdbehandelaarschap","zh.th.50":"Patiëntgebonden onderzoek","zh.th.51":"Monitoring kwaliteit van zorg","zh.th.52":"Ongewenste gebeurtenissen","zh.th.53":"Continu verbeteren","zh.th.54":"Voorbereiding veranderingen","zh.th.6":"Verwisseling","zh.th.7":"Samenwerking en communicatie","zh.th.8":"Eenduidige communicatie","zh.th.9":"Voorlichting"},"en":{"amb.p1":"In the end, a quality system has only one purpose: contributing to good care.","amb.title":"More room for improvement","ath.title":"Less searching. More improving.","con.email":"Email","con.naam":"Name","con.p":"Would you like a demo or to know more? Leave your name and email address. We will contact you.","con.verstuur":"Send","d.f.title":"Six beliefs. One direction.","d.f.voor":"Our philosophy.","d.hero.beeld":"The parnas wordmark with the mountains of Parnassus","d.intro":"Parnas makes quality in healthcare simpler, with two solutions.","d.sector":"Sector","f.1.d":"Simplicity as the starting point.","f.1.t":"Radically simple quality system","f.2.d":"The power of shared practical knowledge.","f.2.t":"Wisdom of the crowd","f.3.d":"From must to want.","f.3.t":"Improving what really matters","f.4.d":"From check to act.","f.4.t":"From accountability to improvement","f.5.d":"From insight to action, without unnecessary steps.","f.5.t":"Frictionless improvement","f.6.d":"More impact with less capacity.","f.6.t":"Fewer, stronger people","fout.email":"This address is not complete. Add the missing part, such as .com.","fout.email.leeg":"Enter your email address.","fout.naam":"Enter your name.","klim.label":"From setting up the quality system to its impact on the organisation, in six steps.","klim.naar":"Impact","klim.van":"Set-up","knop.meer":"More information","meta.title.index":"Parnas: less system, more quality, better care","naam.p":"Inspired by the Greek mythology of Parnas, our name reflects our belief in the power of taking measured and deliberate steps towards progress.","naam.title":"Our name","nav.athio":"Athio","nav.contact":"Contact","nav.filo":"Philosophy","nav.home":"Home","nav.rafini":"Rafini","nav.taal":"Language","pr.t":"St. Antonius Heart Centre","raf.s1":"Hospitals","raf.s2":"VVT","raf.title":"Quality, seen by those who provide care.","s.a.beeld":"Thousands of records, each a dot. Athio goes through them and keeps a short list of 127.","s.a.naar":"left to check","s.a.van":"records","s.alle.vv":"View all 37 themes","s.alle.zh":"View all 54 themes","s.r.beeld":"Hundreds of separate guidelines, each a dot, come together in a small grid of core themes.","s.r.naar":"core themes","s.r.van":"guidelines","s.uit.vv":"from 773 guidelines","s.uit.zh":"from 1200 guidelines","ui.nav":"Main menu","con.bezig":"Sending.","con.ok":"Thank you. We will contact you.","con.mis":"Sending does not work right now. Email us at andre.klappe@parnas.ai.","voet.klein":"© 2026 Parnas. Less system. More quality. Better care.","vv.th.1":"Indication and care needs","vv.th.10":"Consistent, clear and timely communication","vv.th.11":"Autonomy and self-reliance","vv.th.12":"Rights and duties","vv.th.13":"Quality of life","vv.th.14":"Social network and peer support","vv.th.15":"Proactive care planning and dignified end of life","vv.th.16":"Personal and physical care","vv.th.17":"Psychosocial care","vv.th.18":"Daytime activities","vv.th.19":"Qualified and competent caregivers","vv.th.2":"Potential health problems and risks","vv.th.20":"Sustainable employability","vv.th.21":"Informal caregivers","vv.th.22":"Medication safety","vv.th.23":"Food safety","vv.th.24":"Hygiene and infection prevention","vv.th.25":"Involuntary care","vv.th.26":"Resources and living environment","vv.th.27":"Safe living, stay and work environment","vv.th.28":"Availability and confidentiality of client information","vv.th.29":"Accessible, timely and appropriate care","vv.th.3":"Care plan","vv.th.30":"Care offering","vv.th.31":"Governance and leadership","vv.th.32":"Collaboration with external parties","vv.th.33":"Staffing and continuity","vv.th.34":"Ethics and culture","vv.th.35":"Practice-based and scientific research","vv.th.36":"Learning from complications and incidents","vv.th.37":"Learning and improving","vv.th.4":"Changing care needs","vv.th.5":"Trusted, person-centred care","vv.th.6":"Care according to agreements and legislation","vv.th.7":"Care coordination and responsibilities","vv.th.8":"Information transfer","vv.th.9":"Collaboration between formal and informal caregivers","zh.th.1":"Accessibility and timeliness","zh.th.10":"Patient participation","zh.th.11":"Patient rights and responsibilities","zh.th.12":"Refusal of care","zh.th.13":"Donation","zh.th.14":"Examination, assessment and diagnosis","zh.th.15":"Care plan","zh.th.16":"Recognising changes in a patient’s condition","zh.th.17":"Monitoring of care","zh.th.18":"Sedation","zh.th.19":"Anaesthesia","zh.th.2":"Hospital admission","zh.th.20":"Surgery","zh.th.21":"Transplantation","zh.th.22":"Transfusion","zh.th.23":"Evidence-based care","zh.th.24":"Tailored care","zh.th.25":"Patient vulnerabilities","zh.th.26":"Pain management","zh.th.27":"Nutrition and nutritional therapy","zh.th.28":"Resuscitation","zh.th.29":"End-of-life care","zh.th.3":"Patient transport","zh.th.30":"Competent healthcare professionals","zh.th.31":"Healthy and resilient healthcare professionals","zh.th.32":"Availability of patient information","zh.th.33":"Integrity and confidentiality of patient information","zh.th.34":"Laboratory services","zh.th.35":"Radiology services","zh.th.36":"Medication","zh.th.37":"Infection prevention","zh.th.38":"Food safety","zh.th.39":"Used, soiled and/or hazardous materials","zh.th.4":"Information transfer at discharge, transfer and aftercare","zh.th.40":"Safety and security","zh.th.41":"Medical technology and devices","zh.th.42":"Building and facilities","zh.th.43":"Care offering","zh.th.44":"Governance","zh.th.45":"Leadership","zh.th.46":"Contracting external parties","zh.th.47":"Capacity management","zh.th.48":"Ethics and culture","zh.th.49":"Emergencies and disasters","zh.th.5":"Division of responsibilities and lead practitioner role","zh.th.50":"Patient-related research","zh.th.51":"Monitoring quality of care","zh.th.52":"Adverse events","zh.th.53":"Continuous improvement","zh.th.54":"Preparing for change","zh.th.6":"Mix-ups","zh.th.7":"Collaboration and communication","zh.th.8":"Unambiguous communication","zh.th.9":"Patient education"}}};
+</script>
+<script>
+(() => {
+  'use strict';
+  const root = document.getElementById('logo-beweging');
+  if (!root) return;
+
+  /* ---------- glyph data: "parnas" in Poppins Light, outlines in font units (y down) ---------- */
+  const G = {"ink":[80,-556,3353,258],"track":-25,"letters":[{"char":"p","x":0,"d":"M366 -554Q440 -554 499.5 -519.5Q559 -485 592.5 -421.5Q626 -358 626 -274Q626 -190 592.5 -126.0Q559 -62 499.5 -27.0Q440 8 366 8Q289 8 232.0 -28.5Q175 -65 149 -120V258H80V-546H149V-426Q175 -481 231.5 -517.5Q288 -554 366 -554ZM352 -493Q296 -493 249.5 -466.0Q203 -439 176.0 -389.0Q149 -339 149 -273Q149 -207 176.0 -157.0Q203 -107 249.5 -80.0Q296 -53 352 -53Q410 -53 456.0 -79.5Q502 -106 528.5 -156.5Q555 -207 555 -274Q555 -342 528.5 -391.5Q502 -441 456.0 -467.0Q410 -493 352 -493Z","bbox":[80,-554,626,258]},{"char":"a","x":650,"d":"M309 -554Q387 -554 443.5 -518.0Q500 -482 525 -426V-546H595V0H525V-121Q499 -65 442.5 -28.5Q386 8 308 8Q234 8 174.5 -27.0Q115 -62 81.5 -126.0Q48 -190 48 -274Q48 -358 81.5 -421.5Q115 -485 174.5 -519.5Q234 -554 309 -554ZM322 -493Q264 -493 218.0 -467.0Q172 -441 145.5 -391.5Q119 -342 119 -274Q119 -207 145.5 -156.5Q172 -106 218.0 -79.5Q264 -53 322 -53Q378 -53 424.5 -80.0Q471 -107 498.0 -157.0Q525 -207 525 -273Q525 -339 498.0 -389.0Q471 -439 424.5 -466.0Q378 -493 322 -493Z","bbox":[48,-554,595,8]},{"char":"r","x":1300,"d":"M337 -556V-483H318Q242 -483 196.0 -442.0Q150 -401 150 -305V0H80V-546H150V-449Q173 -500 220.5 -528.0Q268 -556 337 -556Z","bbox":[80,-556,337,0]},{"char":"n","x":1637,"d":"M558 -320V0H489V-312Q489 -401 444.5 -448.0Q400 -495 323 -495Q244 -495 197.0 -445.0Q150 -395 150 -298V0H80V-546H150V-453Q176 -503 225.0 -529.5Q274 -556 336 -556Q434 -556 496.0 -495.5Q558 -435 558 -320Z","bbox":[80,-556,558,0]},{"char":"a","x":2245,"d":"M309 -554Q387 -554 443.5 -518.0Q500 -482 525 -426V-546H595V0H525V-121Q499 -65 442.5 -28.5Q386 8 308 8Q234 8 174.5 -27.0Q115 -62 81.5 -126.0Q48 -190 48 -274Q48 -358 81.5 -421.5Q115 -485 174.5 -519.5Q234 -554 309 -554ZM322 -493Q264 -493 218.0 -467.0Q172 -441 145.5 -391.5Q119 -342 119 -274Q119 -207 145.5 -156.5Q172 -106 218.0 -79.5Q264 -53 322 -53Q378 -53 424.5 -80.0Q471 -107 498.0 -157.0Q525 -207 525 -273Q525 -339 498.0 -389.0Q471 -439 424.5 -466.0Q378 -493 322 -493Z","bbox":[48,-554,595,8]},{"char":"s","x":2895,"d":"M48 -154H120Q125 -108 163.5 -79.5Q202 -51 267 -51Q324 -51 356.5 -78.0Q389 -105 389 -145Q389 -173 371.0 -191.0Q353 -209 325.5 -219.5Q298 -230 251 -242Q190 -258 152.0 -274.0Q114 -290 87.5 -321.5Q61 -353 61 -406Q61 -446 85.0 -480.0Q109 -514 153.0 -534.0Q197 -554 253 -554Q341 -554 395.0 -509.5Q449 -465 453 -387H383Q380 -435 345.5 -464.5Q311 -494 251 -494Q198 -494 165.0 -469.0Q132 -444 132 -407Q132 -375 151.5 -354.5Q171 -334 200.0 -322.5Q229 -311 278 -297Q337 -281 372.0 -266.0Q407 -251 432.0 -222.0Q457 -193 458 -145Q458 -101 434.0 -66.5Q410 -32 367.0 -12.0Q324 8 268 8Q174 8 114.5 -35.5Q55 -79 48 -154Z","bbox":[48,-554,458,8]}],"rDot":[80,150,650,680],"rStem":[80,150,546,449]};
+
+  const NS = 'http://www.w3.org/2000/svg';
+  const el = (tag, attrs, parent) => {
+    const e = document.createElementNS(NS, tag);
+    if (attrs) for (const k in attrs) e.setAttribute(k, attrs[k]);
+    if (parent) parent.appendChild(e);
+    return e;
+  };
+
+  /* ---------- geometry (viewBox units, 1920 x 1080) ---------- */
+  const CX = 960, CY = 540;
+  const S = 0.204;                       // font units -> px (font size 204 px)
+  const BASE_Y = 596;                    // baseline: x-height band centred on the frame
+  const INK_CX = (G.ink[0] + G.ink[2]) / 2;
+  const X0 = CX - INK_CX * S;            // pen origin so the ink is centred
+  const HOR_Y = 670;                     // horizon line, just under the p's descender
+  const RISE = 206;                      // distance the letters travel up from behind the horizon
+  const RISE_FAR = 640;                  // ... or from below the bottom edge of the frame
+
+  const LETTERS = G.letters.map((l) => {
+    const px = X0 + l.x * S;
+    return { char: l.char, d: l.d, px, cx: px + (l.bbox[0] + l.bbox[2]) / 2 * S, cy: BASE_Y + (l.bbox[1] + l.bbox[3]) / 2 * S };
+  });
+  // the thin green stripe above the r's stem: [x0, x1, bottom, top] in font units, y up
+  const R_DOT = G.rDot;
+  const PIECES = [];
+  LETTERS.forEach((l, i) => {
+    PIECES.push({ li: i, kind: 'whole', d: l.d, l });
+    if (l.char === 'r') PIECES.push({ li: i, kind: 'dot', d: `M${R_DOT[0]} ${-R_DOT[3]}H${R_DOT[1]}V${-R_DOT[2]}H${R_DOT[0]}Z`, l });
+  });
+
+  /* ---------- easing ---------- */
+  function bezier(x1, y1, x2, y2) {
+    const cx = 3 * x1, bx = 3 * (x2 - x1) - cx, ax = 1 - cx - bx;
+    const cy = 3 * y1, by = 3 * (y2 - y1) - cy, ay = 1 - cy - by;
+    const sx = (t) => ((ax * t + bx) * t + cx) * t;
+    const sy = (t) => ((ay * t + by) * t + cy) * t;
+    const dsx = (t) => (3 * ax * t + 2 * bx) * t + cx;
+    return (x) => {
+      if (x <= 0) return 0;
+      if (x >= 1) return 1;
+      let t = x;
+      for (let i = 0; i < 8; i++) {
+        const e = sx(t) - x;
+        if (Math.abs(e) < 1e-7) return sy(t);
+        const d = dsx(t);
+        if (Math.abs(d) < 1e-7) break;
+        t -= e / d;
+      }
+      let lo = 0, hi = 1;
+      t = x;
+      for (let i = 0; i < 40; i++) {
+        const v = sx(t);
+        if (Math.abs(v - x) < 1e-7) break;
+        if (v < x) lo = t; else hi = t;
+        t = (lo + hi) / 2;
+      }
+      return sy(t);
+    };
+  }
+  const E = {
+    inOut: bezier(0.65, 0, 0.35, 1),
+    grow: bezier(0.7, 0, 0.2, 1),
+    outCubic: (t) => 1 - Math.pow(1 - t, 3),
+    outQuad: (t) => 1 - (1 - t) * (1 - t),
+    inOutSine: (t) => -(Math.cos(Math.PI * t) - 1) / 2
+  };
+  // a light spring, as on the iPhone: about half a second to its place, with a small overshoot (t in seconds)
+  function spring(zeta, tPeak) {
+    const wd = Math.PI / tPeak, w = wd / Math.sqrt(1 - zeta * zeta), a = zeta * w;
+    return (t) => (t <= 0 ? 0 : 1 - Math.exp(-a * t) * (Math.cos(wd * t) + (a / wd) * Math.sin(wd * t)));
+  }
+  const SPRING = { letter: spring(0.72, 0.42), letterFar: spring(0.74, 0.6), float: spring(0.84, 1.15), mountain: spring(0.86, 1.05) };
+  const clamp01 = (v) => (v < 0 ? 0 : v > 1 ? 1 : v);
+  const prog = (t, start, dur) => clamp01((t - start) / dur);
+  const lerp = (a, b, k) => a + (b - a) * k;
+
+  /* ---------- colour helpers (OKLab mixing) ---------- */
+  const hex2rgb = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255);
+  const toLin = (c) => (c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4));
+  const toSrgb = (c) => (c <= 0.0031308 ? 12.92 * c : 1.055 * Math.pow(c, 1 / 2.4) - 0.055);
+  function rgb2oklab(rgb) {
+    const [r, g, b] = rgb.map(toLin);
+    const l = Math.cbrt(0.4122214708 * r + 0.5363325363 * g + 0.0514459929 * b);
+    const m = Math.cbrt(0.2119034982 * r + 0.6806995451 * g + 0.1073969566 * b);
+    const s = Math.cbrt(0.0883024619 * r + 0.2817188376 * g + 0.6299787005 * b);
+    return [0.2104542553 * l + 0.793617785 * m - 0.0040720468 * s,
+            1.9779984951 * l - 2.428592205 * m + 0.4505937099 * s,
+            0.0259040371 * l + 0.7827717662 * m - 0.808675766 * s];
+  }
+  function oklab2hex(lab) {
+    const [L, a, b] = lab;
+    const l = Math.pow(L + 0.3963377774 * a + 0.2158037573 * b, 3);
+    const m = Math.pow(L - 0.1055613458 * a - 0.0638541728 * b, 3);
+    const s = Math.pow(L - 0.0894841775 * a - 1.291485548 * b, 3);
+    const rgb = [4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * s,
+                 -1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s,
+                 -0.0041960863 * l - 0.7034186147 * m + 1.707614701 * s];
+    return '#' + rgb.map((c) => Math.round(clamp01(toSrgb(c)) * 255).toString(16).padStart(2, '0')).join('');
+  }
+  const mixHex = (h1, h2, k) => {
+    const a = rgb2oklab(hex2rgb(h1)), b = rgb2oklab(hex2rgb(h2));
+    return oklab2hex([lerp(a[0], b[0], k), lerp(a[1], b[1], k), lerp(a[2], b[2], k)]);
+  };
+
+  /* ---------- stage palettes ---------- */
+  const SCHEMES = {
+    light: {  // achtergrond, with a soft light in the middle; the wordmark in groen, the stripe a lighter green (the bright green of the parnas.ai mountain)
+      bg: ['#F7F9F8', '#EEF2F0', '#E5EBE8'],
+      word: '#176B4E', dot: '#009B6D',
+      deep: '#176B4E', bright: '#009B6D', mint: '#70C6AC', far: '#A6DAC8',
+      shadow: '#176B4E', shadowAlpha: 0.045            // the horizon shadow: green, softer than black
+    },
+    dark: {   // het verloop: the wordmark in white, the stripe in verloop-fel
+      verloop: true,
+      word: '#FFFFFF', dot: '#22C75F',
+      deep: '#FFFFFF', bright: '#22C75F', mint: '#1C9D88', far: '#17806F',
+      shadow: '#06140F', shadowAlpha: 0.15
+    }
+  };
+
+  /* ---------- build the SVG scene (every id starts with rv-, so nothing clashes with the page) ---------- */
+  const svg = root.querySelector('.rv-stage');
+  const defs = el('defs', null, svg);
+
+  const bgGrad = el('radialGradient', { id: 'rv-bg', gradientUnits: 'userSpaceOnUse', cx: CX, cy: 520, r: 1180, fx: CX, fy: 500 }, defs);
+  const bgStops = [0, 0.5, 1].map((o) => el('stop', { offset: o }, bgGrad));
+
+  // the verloop: deep green, a broad soft light from the top right, teal low left, fine grain
+  const vlBase = el('linearGradient', { id: 'rv-vlbase', gradientUnits: 'userSpaceOnUse', x1: 761, y1: -204, x2: 1159, y2: 1284 }, defs);
+  [[0, '#0F1D17'], [0.28, '#11291C'], [0.58, '#134A31'], [1, '#15634D']].forEach(([o, c]) => el('stop', { offset: o, 'stop-color': c }, vlBase));
+  const vlFel = el('radialGradient', { id: 'rv-vlfel', gradientUnits: 'userSpaceOnUse', cx: 1920, cy: 0, r: 1080, gradientTransform: 'translate(1920 0) scale(2.311 1) translate(-1920 0)' }, defs);
+  [[0, 0.95], [0.14, 0.7], [0.3, 0.45], [0.46, 0.24], [0.62, 0.1], [0.78, 0.03], [0.92, 0]].forEach(([o, a]) => el('stop', { offset: o, 'stop-color': '#22C75F', 'stop-opacity': a }, vlFel));
+  const vlTeal = el('radialGradient', { id: 'rv-vlteal', gradientUnits: 'userSpaceOnUse', cx: 288, cy: 1188, r: 864, gradientTransform: 'translate(288 1188) scale(2.667 1) translate(-288 -1188)' }, defs);
+  [[0, 0.7], [0.26, 0.42], [0.5, 0.18], [0.72, 0.05], [0.9, 0]].forEach(([o, a]) => el('stop', { offset: o, 'stop-color': '#1C9D88', 'stop-opacity': a }, vlTeal));
+  const grainPat = el('pattern', { id: 'rv-grain', patternUnits: 'userSpaceOnUse', width: 220, height: 220 }, defs);
+  const grainImg = el('image', { width: 220, height: 220, preserveAspectRatio: 'none' }, grainPat);
+
+  const hclip = el('clipPath', { id: 'rv-hclip', clipPathUnits: 'userSpaceOnUse' }, defs);
+  const hclipRect = el('rect', { x: -600, y: -600, width: 3120, height: HOR_Y + 600 }, hclip);
+
+  const blurs = PIECES.map((pc, k) => {
+    const f = el('filter', { id: 'rv-lf' + k, filterUnits: 'userSpaceOnUse', x: pc.l.cx - 560, y: BASE_Y - 520, width: 1120, height: 960, 'color-interpolation-filters': 'sRGB' }, defs);
+    return { f, gb: el('feGaussianBlur', { stdDeviation: '0 0' }, f) };
+  });
+
+  const backdrop = el('g', null, svg);
+  const bgPlain = el('rect', { width: 1920, height: 1080, fill: 'url(#rv-bg)' }, backdrop);
+  const bgVerloop = el('g', null, backdrop);
+  el('rect', { width: 1920, height: 1080, fill: 'url(#rv-vlbase)' }, bgVerloop);
+  el('rect', { width: 1920, height: 1080, fill: 'url(#rv-vlteal)' }, bgVerloop);
+  el('rect', { width: 1920, height: 1080, fill: 'url(#rv-vlfel)' }, bgVerloop);
+  el('rect', { width: 1920, height: 1080, fill: 'url(#rv-grain)', opacity: 0.35, style: 'mix-blend-mode: overlay' }, bgVerloop);
+  const scene = el('g', null, svg);
+  const rng = (seed) => {
+    let s = seed >>> 0;
+    return () => {
+      s = (s + 0x6D2B79F5) >>> 0;
+      let t = s;
+      t = Math.imul(t ^ (t >>> 15), t | 1);
+      t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  };
+
+  // mountain: the front mountain is the Parnassus drawing on parnas.ai, path data unchanged; the far mountains are
+  // completed into whole peaks and hidden where they pass behind it. Lines further away get depth-of-field blur;
+  // each line rises from behind the horizon on its own beat.
+  const MS = 0.62;                       // site units -> px, on the horizon
+  const ART_BASE = 509;                  // bottom edge of the drawing on the site, where its lines are cut off
+  const ART_CX = 626.2;                  // centre of the drawing's extent, placed on the frame centre
+  const LINE_W = 2.8;                    // px on the stage, in every layout and at any size (finer than the site's 3.72 px)
+  const DEPTH_BLUR = 4.4;                // px of blur on a line at depth 1
+  // Every line runs from the horizon up and back down to it. group: the mountain a line belongs to, its outline first.
+  // follow: an inner line that met the outline on the site now runs on down beside the outline's right face, this far inside.
+  const DRAWING = ['farL', 'farR', 'mid', 'front'];
+  // Onderkant: a wider, grander range. More peaks stand left and right of the drawing: its own mountains again,
+  // turned and resized, their lines as fine as the others. Further back means lighter and softer, nearer sharper;
+  // every: a copy takes every n-th line of its source.
+  const COPIES = [], ORDER = DRAWING;
+
+  // Schaduw: only a soft shadow upward from the horizon; its crisp lower edge reads as a fold, and it fades out to the sides
+  const shadowGrad = el('radialGradient', { id: 'rv-shadow', gradientUnits: 'userSpaceOnUse', cx: CX, cy: HOR_Y, r: 92 }, defs);
+  const SHADOW_PROFILE = [[0, 1], [0.18, 0.72], [0.42, 0.34], [0.7, 0.1], [1, 0]];
+  const shadowStops = SHADOW_PROFILE.map(([o]) => el('stop', { offset: o }, shadowGrad));
+  const shadowRect = el('rect', { x: CX - 800, y: HOR_Y - 140, width: 1600, height: 140, fill: 'url(#rv-shadow)' }, scene);
+  const mountain = el('g', null, scene);
+  const mclip = el('clipPath', { id: 'rv-mclip', clipPathUnits: 'userSpaceOnUse' }, defs);
+  el('rect', { x: -3000, y: -3000, width: 7000, height: 3000 + ART_BASE }, mclip);
+  const mountainClip = el('g', { 'clip-path': 'url(#rv-mclip)', fill: 'none', 'stroke-linecap': 'round', 'stroke-linejoin': 'round', 'stroke-width': 6 }, mountain);
+
+  const peakIndex = (ys) => { let top = 0; for (let j = 1; j < ys.length; j++) if (ys[j] < ys[top]) top = j; return top; };
+  const GROUPS = {};
+  [["farL",[["mint",1,0,[-400,-292,-185,-78,27,130,232,332,430,526,619,709,796,881,966,1050,1133,1216,1299,1382,1465,1547,1630,1712,1795,1878,1962,2045,2129,2213,2297,2380,2462,2546,2631,2720,2812,2911,3016,3127,3243,3360,3475,3583,3683,3772,3852,3925,3994,4060,4123,4185,4246,4307,4368,4429,4490,4552,4615,4678,4742,4806,4871,4936,5002,5068,5134,5200,5267,5333,5400,5467,5534,5600],[5090,5038,4984,4929,4871,4810,4747,4681,4612,4539,4463,4384,4302,4218,4132,4046,3960,3874,3787,3700,3613,3526,3439,3352,3265,3178,3092,3006,2921,2835,2749,2662,2575,2489,2404,2323,2248,2180,2124,2084,2063,2064,2089,2136,2201,2279,2368,2462,2561,2661,2763,2866,2969,3072,3176,3279,3382,3485,3587,3689,3791,3892,3993,4094,4195,4295,4395,4495,4595,4695,4794,4894,4992,5090]],["mint",0.9845,0.3349,[-193,-87,18,122,225,326,425,522,618,710,801,888,974,1059,1143,1227,1310,1394,1477,1560,1643,1726,1809,1892,1976,2060,2145,2229,2314,2398,2483,2569,2658,2752,2852,2959,3073,3191,3311,3426,3533,3629,3715,3793,3864,3932,3998,4061,4123,4185,4246,4307,4369,4431,4494,4558,4623,4688,4753,4819,4886,4953,5021,5089,5157,5226,5295,5364,5393],[5090,5033,4975,4915,4853,4788,4720,4649,4576,4500,4420,4338,4254,4169,4083,3997,3910,3824,3737,3650,3563,3477,3390,3303,3217,3131,3045,2960,2874,2789,2704,2620,2540,2464,2397,2343,2305,2288,2297,2330,2384,2456,2540,2632,2728,2828,2929,3031,3133,3237,3340,3444,3547,3649,3752,3854,3955,4056,4157,4257,4357,4457,4556,4655,4754,4853,4951,5049,5090]],["mint",0.9576,0.9149,[165,266,365,464,560,656,749,841,931,1019,1105,1191,1276,1361,1445,1530,1614,1697,1781,1865,1948,2033,2117,2203,2289,2376,2465,2556,2652,2753,2862,2978,3098,3216,3328,3429,3519,3600,3676,3747,3814,3880,3943,4005,4067,4129,4191,4255,4319,4385,4451,4518,4587,4656,4726,4797,4869,4942,5016,5035],[5090,5024,4957,4888,4816,4743,4667,4589,4510,4428,4344,4260,4175,4090,4004,3918,3832,3746,3659,3573,3487,3401,3316,3231,3147,3064,2983,2905,2832,2767,2717,2686,2680,2700,2745,2810,2890,2978,3072,3169,3268,3369,3471,3574,3677,3781,3883,3986,4087,4188,4288,4388,4487,4585,4683,4780,4876,4972,5066,5090]],["mint",0.8987,1.6471,[772,868,962,1055,1145,1235,1323,1411,1498,1584,1669,1754,1839,1924,2008,2092,2176,2261,2347,2434,2523,2615,2711,2814,2926,3045,3164,3277,3377,3467,3548,3623,3694,3761,3825,3887,3949,4012,4076,4141,4208,4277,4347,4418,4492,4567,4644,4689],[5090,5017,4942,4865,4787,4706,4625,4542,4459,4375,4290,4205,4120,4035,3949,3863,3777,3691,3607,3524,3443,3366,3294,3232,3188,3170,3182,3223,3288,3369,3457,3551,3649,3749,3850,3953,4057,4159,4261,4362,4462,4561,4658,4755,4850,4944,5037,5090]],["mint",0.7987,2.4997,[1675,1770,1863,1954,2043,2131,2217,2303,2388,2473,2557,2641,2725,2811,2900,2993,3093,3205,3324,3438,3535,3618,3692,3761,3825,3887,3949,4014,4080,4149,4220,4293,4369,4421],[5090,5017,4941,4862,4781,4698,4615,4530,4445,4360,4274,4188,4103,4019,3937,3861,3795,3751,3747,3785,3855,3942,4036,4135,4237,4340,4443,4544,4645,4743,4840,4936,5029,5090]],["mint",0.6867,3.4546,[2686,2780,2871,2958,3044,3129,3214,3300,3393,3503,3619,3707,3778,3841,3905,3972,4044,4121],[5090,5015,4935,4852,4767,4681,4595,4511,4434,4387,4415,4497,4594,4697,4800,4900,4997,5090]]]],["farR",[["mint",0.82,0,[8500,8579,8656,8731,8805,8877,8948,9017,9085,9152,9217,9282,9346,9411,9478,9548,9621,9699,9783,9875,9976,10087,10203,10321,10436,10547,10653,10755,10853,10950,11044,11134,11219,11299,11374,11447,11517,11586,11656,11726,11799,11876,11958,12044,12136,12232,12331,12433,12520],[5090,4999,4907,4814,4720,4624,4527,4429,4330,4230,4130,4028,3927,3827,3727,3629,3534,3443,3358,3283,3222,3183,3167,3173,3200,3243,3298,3361,3429,3500,3574,3653,3738,3827,3920,4016,4113,4211,4309,4406,4501,4593,4681,4763,4841,4913,4979,5041,5090]],["mint",0.7761,0.6029,[8869,8948,9025,9100,9173,9244,9313,9381,9448,9513,9578,9643,9709,9779,9852,9932,10020,10119,10230,10348,10468,10583,10693,10796,10896,10993,11087,11176,11259,11336,11410,11480,11549,11619,11690,11765,11846,11932,12023,12120,12221,12325,12351],[5090,4999,4907,4813,4717,4621,4523,4424,4324,4223,4121,4020,3920,3822,3728,3638,3556,3488,3442,3424,3434,3466,3516,3576,3643,3714,3789,3870,3957,4048,4144,4241,4339,4437,4534,4627,4717,4801,4878,4950,5015,5075,5090]],["mint",0.6999,1.6471,[9509,9587,9663,9736,9807,9876,9942,10007,10072,10139,10211,10289,10380,10486,10604,10723,10834,10938,11036,11131,11219,11299,11373,11443,11512,11584,11661,11745,11838,11936,12040,12058],[5090,4999,4905,4810,4713,4614,4514,4413,4311,4212,4115,4024,3945,3889,3870,3888,3933,3994,4062,4136,4218,4308,4403,4501,4599,4696,4788,4873,4951,5019,5080,5090]],["mint",0.6039,2.9652,[10316,10394,10467,10535,10601,10668,10745,10846,10965,11074,11172,11259,11334,11404,11479,11569,11670,11687],[5090,4998,4901,4802,4700,4600,4508,4443,4442,4493,4563,4646,4741,4839,4933,5015,5080,5090]]]],["mid",[["deep",0.62,0,[2272,2326,2381,2437,2493,2550,2608,2666,2726,2785,2846,2907,2969,3032,3095,3159,3224,3289,3355,3421,3488,3555,3623,3692,3761,3831,3901,3972,4043,4114,4186,4259,4332,4405,4479,4554,4628,4704,4779,4855,4931,5008,5085,5162,5240,5318,5397,5478,5561,5649,5741,5840,5944,6055,6171,6289,6406,6520,6628,6729,6824,6913,6996,7076,7153,7228,7302,7376,7449,7523,7597,7671,7744,7818,7892,7966,8039,8113,8187,8261,8334,8408,8482,8556,8629,8703,8777,8850,8923,8997,9070,9143,9217,9291,9365,9439,9514,9589,9664,9740,9816,9893,9970,10048,10127,10206,10287,10368,10451,10535,10621,10709,10798,10850],[5079,4972,4866,4759,4653,4548,4442,4338,4233,4129,4026,3923,3820,3718,3616,3514,3413,3312,3212,3112,3012,2913,2814,2716,2617,2520,2422,2325,2229,2132,2037,1941,1846,1751,1656,1562,1468,1375,1281,1188,1096,1003,911,820,728,637,547,458,372,290,214,147,90,48,23,18,33,67,117,180,253,333,418,508,600,694,788,883,978,1072,1167,1261,1356,1451,1546,1640,1735,1830,1924,2019,2114,2208,2303,2397,2492,2587,2682,2776,2872,2967,3062,3157,3251,3346,3440,3534,3628,3722,3816,3909,4001,4093,4185,4277,4367,4457,4546,4634,4721,4807,4890,4971,5047,5090]],["deep",0.5972,0.098,[2500,2553,2605,2659,2713,2769,2825,2882,2940,2998,3058,3118,3179,3241,3303,3366,3429,3493,3558,3623,3688,3754,3820,3887,3954,4022,4090,4158,4227,4297,4367,4437,4509,4581,4653,4726,4800,4875,4950,5026,5103,5181,5259,5339,5420,5502,5587,5674,5765,5861,5963,6072,6187,6307,6426,6542,6651,6753,6850,6940,7025,7105,7181,7256,7330,7404,7478,7552,7626,7700,7773,7847,7921,7995,8069,8142,8216,8290,8364,8438,8512,8585,8659,8733,8806,8880,8953,9027,9100,9174,9248,9322,9396,9471,9546,9622,9698,9774,9851,9928,10006,10085,10165,10245,10327,10410,10494,10581,10670,10761,10800],[5082,4973,4865,4758,4651,4544,4438,4332,4227,4122,4018,3914,3811,3707,3605,3502,3400,3299,3197,3096,2996,2895,2795,2695,2595,2496,2397,2298,2200,2102,2004,1907,1811,1714,1619,1523,1429,1334,1241,1148,1056,964,873,783,695,607,521,439,360,288,225,175,142,129,139,170,220,283,354,433,519,609,701,795,889,984,1079,1174,1268,1363,1458,1553,1647,1742,1837,1932,2026,2121,2216,2311,2405,2500,2595,2690,2785,2880,2975,3070,3165,3260,3355,3449,3543,3638,3731,3825,3918,4011,4103,4195,4286,4377,4467,4556,4644,4731,4816,4900,4980,5058,5090]],["deep",0.5576,0.2678,[2896,2944,2992,3042,3093,3145,3198,3253,3308,3364,3422,3480,3539,3598,3658,3719,3780,3842,3903,3965,4027,4089,4151,4213,4276,4339,4403,4467,4532,4597,4664,4732,4800,4870,4940,5013,5086,5161,5238,5316,5397,5480,5565,5652,5742,5833,5928,6027,6132,6244,6362,6481,6598,6706,6807,6904,6997,7082,7161,7237,7312,7386,7460,7533,7607,7681,7755,7829,7902,7976,8050,8124,8198,8271,8345,8419,8493,8567,8640,8714,8787,8860,8934,9007,9081,9155,9229,9304,9378,9453,9529,9605,9681,9758,9835,9913,9992,10071,10152,10233,10316,10400,10487,10575,10667,10713],[5086,4975,4866,4756,4648,4539,4432,4325,4218,4112,4006,3901,3797,3692,3589,3485,3381,3278,3175,3072,2969,2866,2764,2661,2558,2456,2354,2253,2152,2051,1952,1852,1754,1656,1559,1463,1368,1274,1182,1091,1002,915,830,748,668,590,516,448,390,347,323,324,352,403,468,539,616,700,790,883,977,1072,1167,1261,1356,1451,1546,1640,1735,1830,1925,2019,2114,2209,2304,2398,2493,2588,2683,2778,2873,2968,3063,3158,3253,3347,3442,3536,3630,3724,3817,3910,4003,4095,4187,4279,4369,4459,4549,4637,4724,4809,4893,4974,5052,5090]],["deep",0.5108,0.4821,[3362,3406,3450,3496,3543,3591,3641,3692,3744,3798,3852,3908,3964,4021,4078,4135,4193,4250,4308,4365,4422,4479,4537,4594,4653,4711,4771,4832,4894,4957,5022,5088,5156,5226,5298,5373,5450,5530,5614,5700,5790,5883,5978,6074,6173,6278,6389,6506,6626,6740,6843,6938,7031,7122,7205,7281,7355,7429,7502,7576,7650,7724,7798,7871,7945,8019,8093,8167,8240,8314,8388,8462,8535,8609,8682,8756,8829,8902,8976,9050,9124,9198,9273,9348,9424,9499,9576,9653,9730,9808,9887,9966,10046,10128,10211,10295,10381,10470,10561,10608],[5090,4978,4866,4755,4645,4535,4425,4317,4209,4101,3994,3888,3782,3676,3570,3465,3359,3254,3148,3043,2937,2832,2726,2621,2516,2411,2307,2203,2100,1998,1897,1797,1698,1601,1505,1411,1319,1229,1143,1060,980,904,830,758,691,632,587,563,567,603,665,739,814,893,980,1073,1167,1262,1357,1451,1546,1641,1736,1830,1925,2020,2114,2209,2304,2399,2493,2588,2683,2778,2873,2968,3063,3158,3253,3348,3442,3536,3630,3724,3817,3911,4003,4096,4187,4279,4369,4459,4549,4637,4724,4809,4893,4974,5052,5090]],["deep",0.4675,0.7317,[3788,3832,3876,3921,3967,4014,4062,4111,4161,4211,4262,4314,4367,4421,4474,4529,4584,4639,4695,4752,4809,4866,4925,4985,5046,5108,5171,5236,5303,5371,5441,5513,5588,5664,5743,5823,5906,5991,6080,6171,6265,6364,6469,6581,6700,6818,6927,7022,7111,7199,7285,7363,7438,7512,7587,7660,7734,7808,7882,7956,8030,8103,8177,8251,8325,8398,8472,8545,8619,8692,8766,8839,8913,8987,9061,9136,9211,9286,9362,9438,9515,9592,9669,9748,9827,9907,9988,10070,10154,10239,10327,10417,10502],[5091,4979,4868,4757,4646,4535,4425,4315,4206,4097,3988,3880,3772,3664,3557,3450,3343,3237,3130,3024,2919,2813,2709,2604,2501,2398,2296,2195,2095,1996,1899,1803,1708,1616,1525,1436,1349,1265,1183,1105,1031,963,905,862,843,857,908,981,1062,1143,1227,1318,1412,1506,1601,1695,1790,1885,1980,2074,2169,2264,2359,2453,2548,2643,2738,2833,2928,3023,3118,3213,3308,3402,3497,3591,3685,3778,3871,3964,4057,4149,4241,4332,4422,4511,4600,4688,4774,4858,4940,5020,5090]],["deep",0.4223,1.0112,[4250,4294,4338,4382,4427,4472,4517,4563,4609,4656,4703,4751,4800,4850,4901,4953,5006,5060,5116,5172,5231,5291,5352,5415,5481,5547,5616,5686,5759,5833,5909,5988,6067,6148,6229,6314,6402,6497,6597,6705,6821,6940,7052,7148,7234,7318,7403,7483,7559,7633,7707,7781,7855,7929,8003,8077,8150,8224,8298,8372,8445,8518,8592,8665,8739,8813,8887,8961,9036,9111,9186,9262,9338,9414,9492,9570,9648,9727,9807,9889,9971,10055,10141,10229,10320,10389],[5092,4980,4869,4757,4646,4534,4423,4312,4201,4090,3980,3870,3760,3651,3542,3434,3326,3219,3113,3007,2902,2798,2695,2593,2492,2392,2293,2196,2100,2006,1913,1822,1732,1643,1555,1470,1388,1314,1249,1196,1163,1162,1203,1275,1359,1444,1530,1619,1712,1807,1901,1996,2090,2185,2280,2375,2469,2564,2659,2754,2849,2944,3039,3134,3229,3324,3418,3512,3607,3700,3794,3887,3980,4072,4164,4256,4347,4437,4526,4615,4702,4788,4872,4954,5032,5090]],["deep",0.3851,1.3172,[4700,4743,4786,4829,4872,4915,4959,5002,5047,5091,5137,5183,5229,5277,5326,5375,5426,5479,5533,5590,5649,5710,5774,5840,5908,5979,6051,6126,6203,6282,6363,6446,6533,6626,6725,6831,6945,7064,7180,7281,7369,7456,7542,7624,7701,7776,7850,7924,7998,8072,8145,8219,8293,8366,8440,8513,8587,8661,8735,8809,8883,8958,9033,9109,9185,9261,9338,9415,9493,9572,9652,9732,9814,9897,9981,10068,10157,10248,10287],[5091,4979,4867,4754,4642,4530,4418,4306,4194,4083,3972,3861,3750,3640,3530,3420,3312,3204,3096,2990,2886,2783,2681,2580,2482,2384,2288,2194,2102,2011,1923,1836,1754,1677,1608,1553,1515,1505,1534,1599,1680,1764,1847,1935,2027,2121,2216,2310,2405,2500,2595,2690,2785,2880,2975,3070,3165,3259,3354,3449,3543,3637,3731,3824,3917,4010,4102,4194,4286,4376,4466,4556,4644,4731,4816,4899,4980,5058,5090]],["deep",0.348,1.6471,[5179,5220,5261,5302,5343,5384,5425,5467,5509,5551,5593,5636,5680,5725,5771,5819,5869,5921,5977,6037,6100,6166,6234,6304,6377,6453,6532,6613,6699,6790,6888,6994,7108,7227,7343,7445,7535,7624,7712,7794,7871,7945,8020,8094,8167,8240,8314,8387,8461,8534,8608,8682,8756,8831,8906,8981,9057,9133,9210,9287,9365,9444,9523,9603,9685,9767,9851,9937,10026,10117,10171],[5090,4977,4864,4752,4639,4526,4413,4300,4187,4075,3963,3851,3739,3627,3516,3406,3297,3189,3082,2978,2876,2775,2676,2579,2484,2391,2300,2212,2128,2049,1980,1923,1885,1875,1904,1968,2046,2128,2209,2296,2389,2483,2578,2672,2767,2863,2958,3053,3148,3243,3338,3432,3527,3621,3715,3808,3901,3994,4087,4179,4270,4361,4451,4541,4629,4716,4802,4886,4967,5045,5090]],["deep",0.331,1.999,[5629,5671,5712,5753,5794,5835,5876,5918,5960,6003,6046,6091,6136,6183,6233,6286,6342,6403,6467,6535,6605,6677,6753,6832,6915,7003,7098,7202,7314,7434,7548,7645,7734,7823,7907,7985,8059,8133,8207,8281,8354,8427,8501,8574,8648,8722,8797,8872,8947,9022,9099,9175,9253,9331,9410,9490,9571,9653,9738,9824,9914,10006],[5090,4977,4864,4752,4639,4526,4413,4300,4188,4075,3963,3852,3741,3630,3521,3413,3307,3203,3102,3002,2905,2809,2716,2625,2539,2457,2383,2323,2282,2272,2307,2377,2458,2539,2624,2716,2810,2905,3000,3095,3190,3285,3380,3475,3570,3664,3758,3852,3946,4039,4132,4225,4317,4408,4498,4588,4677,4764,4849,4933,5013,5090]],["deep",0.313,2.3713,[6106,6148,6189,6230,6271,6312,6354,6396,6439,6483,6528,6575,6624,6678,6736,6799,6865,6935,7008,7084,7165,7251,7344,7447,7560,7679,7786,7877,7966,8050,8127,8201,8275,8349,8422,8495,8569,8643,8717,8791,8866,8941,9017,9093,9170,9248,9327,9407,9489,9572,9658,9747,9831],[5090,4977,4864,4751,4639,4526,4413,4301,4188,4076,3965,3855,3745,3638,3533,3430,3330,3232,3137,3044,2955,2871,2795,2734,2696,2698,2752,2830,2912,2997,3089,3184,3278,3373,3468,3564,3659,3753,3848,3942,4036,4130,4223,4316,4408,4500,4590,4680,4768,4854,4938,5019,5090]],["deep",0.2941,2.7627,[6608,6649,6690,6731,6772,6814,6856,6900,6945,6991,7042,7097,7158,7224,7294,7368,7446,7531,7624,7729,7846,7959,8051,8140,8222,8297,8371,8444,8518,8591,8665,8739,8814,8889,8964,9041,9118,9196,9276,9357,9440,9526,9617,9648],[5090,4977,4864,4751,4638,4525,4413,4301,4189,4078,3969,3862,3759,3658,3560,3466,3375,3289,3213,3155,3132,3168,3245,3326,3414,3508,3603,3698,3793,3888,3983,4078,4172,4266,4360,4453,4545,4636,4726,4815,4902,4985,5064,5090]],["deep",0.2742,3.1721,[7132,7173,7215,7256,7298,7340,7385,7432,7483,7542,7608,7679,7755,7839,7934,8045,8161,8253,8340,8416,8490,8564,8637,8711,8785,8860,8936,9012,9090,9169,9251,9335,9425,9456],[5090,4977,4864,4751,4638,4526,4414,4303,4194,4089,3989,3891,3799,3712,3639,3595,3618,3695,3779,3872,3967,4062,4157,4252,4347,4441,4535,4628,4719,4810,4898,4984,5064,5090]],["deep",0.2536,3.5987,[7678,7720,7761,7803,7847,7894,7951,8017,8091,8175,8279,8392,8481,8559,8633,8707,8781,8855,8931,9009,9089,9173,9256],[5090,4977,4864,4751,4638,4528,4421,4321,4226,4140,4080,4102,4183,4275,4370,4465,4560,4655,4748,4840,4930,5017,5090]],["deep",0.2322,4.0415,[8246,8287,8330,8382,8452,8545,8648,8725,8800,8875,8954,9040,9048],[5090,4976,4863,4753,4655,4578,4623,4716,4812,4906,4999,5084,5090]]]],["front",[["bright",0.14,0,[4827,4937,5047,5154,5258,5360,5458,5552,5642,5727,5809,5887,5963,6037,6110,6183,6256,6330,6405,6481,6559,6640,6723,6809,6898,6988,7081,7175,7272,7370,7471,7573,7678,7787,7899,8016,8134,8253,8372,8488,8601,8711,8818,8919,9016,9106,9191,9272,9350,9424,9496,9566,9635,9703,9770,9839,9907,9977,10048,10120,10193,10268,10345,10425,10507,10593,10681,10771,10863,10954,10992],[5089,5042,4993,4939,4880,4817,4748,4674,4594,4510,4422,4331,4238,4144,4049,3953,3858,3764,3670,3577,3487,3398,3312,3228,3147,3068,2992,2918,2847,2778,2713,2651,2593,2543,2504,2480,2471,2477,2494,2522,2560,2607,2662,2725,2795,2874,2958,3046,3138,3232,3328,3425,3523,3622,3722,3820,3919,4016,4113,4209,4304,4398,4490,4579,4667,4751,4832,4911,4987,5060,5089]],["bright",0.1288,0.1391,[4977,5087,5196,5302,5406,5506,5602,5693,5781,5865,5945,6023,6100,6175,6250,6325,6400,6476,6553,6632,6712,6795,6880,6968,7057,7149,7243,7338,7436,7537,7639,7745,7855,7969,8088,8208,8328,8446,8562,8675,8783,8888,8986,9079,9167,9250,9329,9405,9477,9547,9616,9685,9753,9821,9890,9961,10032,10105,10178,10254,10332,10413,10496,10583,10672,10763,10856,10951],[5094,5046,4994,4939,4877,4811,4738,4661,4579,4492,4403,4312,4219,4125,4031,3937,3844,3751,3658,3567,3478,3391,3306,3223,3143,3065,2990,2918,2848,2782,2720,2662,2613,2577,2557,2553,2562,2583,2615,2656,2707,2767,2836,2912,2994,3081,3171,3265,3361,3458,3557,3656,3755,3853,3952,4049,4146,4242,4337,4430,4521,4610,4697,4780,4861,4939,5015,5089]],["bright",0.1093,0.3799,[5236,5346,5453,5557,5658,5754,5846,5933,6018,6099,6178,6257,6335,6414,6493,6571,6650,6729,6808,6890,6973,7058,7145,7234,7325,7418,7514,7612,7713,7818,7928,8042,8160,8280,8400,8518,8634,8746,8853,8954,9049,9138,9224,9307,9384,9457,9527,9596,9664,9733,9802,9872,9943,10015,10088,10164,10241,10321,10404,10490,10578,10669,10762,10856,10880],[5101,5051,4997,4937,4871,4799,4722,4639,4553,4465,4375,4284,4193,4102,4011,3920,3829,3738,3648,3560,3473,3388,3305,3224,3145,3069,2996,2927,2862,2804,2754,2718,2697,2693,2702,2725,2758,2801,2855,2921,2995,3075,3159,3247,3339,3434,3532,3631,3729,3828,3927,4024,4121,4217,4313,4406,4498,4588,4675,4760,4841,4920,4996,5071,5089]],["bright",0.0847,0.6839,[5564,5672,5777,5878,5973,6063,6149,6231,6312,6392,6473,6555,6639,6722,6805,6887,6969,7051,7133,7216,7301,7387,7475,7566,7659,7756,7856,7962,8073,8190,8309,8429,8548,8665,8778,8886,8986,9078,9166,9252,9335,9412,9482,9551,9619,9688,9758,9829,9901,9973,10048,10125,10204,10286,10371,10458,10548,10640,10734,10790],[5111,5058,5000,4934,4861,4782,4697,4610,4521,4431,4342,4254,4168,4082,3995,3907,3819,3730,3643,3556,3471,3387,3305,3226,3151,3079,3013,2956,2911,2882,2870,2873,2890,2919,2960,3012,3079,3156,3238,3322,3408,3501,3599,3697,3796,3895,3992,4090,4186,4282,4376,4468,4559,4647,4732,4814,4894,4971,5046,5089]],["bright",0.0672,1.038,[5823,5930,6033,6131,6225,6313,6398,6481,6563,6647,6731,6817,6902,6987,7071,7154,7238,7322,7407,7493,7581,7671,7765,7861,7963,8070,8184,8302,8422,8541,8658,8772,8880,8981,9073,9162,9250,9332,9408,9480,9551,9622,9694,9767,9840,9914,9990,10068,10148,10231,10316,10404,10495,10587,10641],[5107,5051,4990,4921,4845,4764,4679,4593,4505,4418,4333,4249,4164,4079,3993,3906,3820,3734,3649,3566,3484,3405,3329,3258,3194,3140,3101,3080,3076,3088,3114,3153,3205,3271,3347,3428,3510,3598,3691,3787,3884,3980,4077,4172,4268,4362,4455,4547,4636,4723,4808,4889,4968,5045,5089]],["bright",0.05,1.4345,[6086,6191,6292,6390,6483,6572,6659,6745,6831,6919,7006,7093,7180,7265,7351,7437,7524,7612,7702,7793,7888,7987,8092,8203,8320,8439,8559,8676,8789,8896,8995,9088,9179,9265,9346,9423,9499,9574,9649,9725,9800,9876,9954,10033,10115,10199,10286,10375,10466],[5099,5039,4975,4904,4828,4747,4664,4580,4497,4414,4331,4249,4165,4080,3996,3912,3829,3747,3667,3589,3515,3447,3387,3341,3314,3306,3317,3344,3386,3441,3509,3585,3664,3747,3836,3928,4022,4116,4210,4304,4397,4490,4582,4672,4760,4846,4930,5010,5089]],["bright",0.0312,1.8686,[6374,6476,6575,6672,6766,6858,6949,7040,7131,7221,7310,7398,7487,7576,7665,7755,7847,7941,8039,8141,8251,8367,8487,8606,8722,8832,8936,9034,9128,9218,9304,9387,9468,9547,9626,9703,9781,9859,9938,10019,10101,10187,10274],[5090,5025,4958,4886,4811,4734,4655,4576,4497,4418,4337,4255,4174,4093,4012,3933,3855,3780,3710,3647,3597,3567,3559,3573,3605,3653,3713,3782,3858,3938,4022,4109,4198,4288,4379,4471,4563,4655,4745,4835,4922,5007,5089]],["bright",0.0201,2.3366,[6689,6788,6886,6980,7073,7164,7256,7347,7438,7528,7619,7711,7803,7898,7994,8094,8198,8310,8428,8548,8666,8778,8885,8987,9084,9176,9265,9349,9429,9508,9585,9661,9738,9816,9896,9978,9998],[5089,5022,4951,4877,4800,4722,4644,4565,4486,4407,4328,4250,4174,4099,4027,3960,3901,3856,3834,3835,3859,3901,3956,4021,4092,4169,4250,4336,4426,4517,4609,4702,4795,4886,4976,5064,5086]],["bright",0.0089,2.8358,[7024,7121,7215,7307,7399,7491,7583,7676,7771,7867,7965,8066,8170,8280,8395,8515,8634,8749,8859,8964,9065,9158,9244,9324,9400,9473,9546,9619,9694,9700],[5089,5017,4942,4865,4787,4709,4632,4556,4481,4408,4338,4272,4213,4163,4131,4122,4140,4176,4225,4283,4349,4425,4509,4600,4693,4788,4884,4980,5074,5082]],["bright",0,3.3639,[7466,7558,7650,7741,7834,7930,8029,8131,8238,8349,8465,8585,8704,8819,8931,9034,9123,9201,9272,9338,9402,9413],[5089,5012,4933,4855,4778,4705,4636,4572,4516,4469,4437,4430,4449,4483,4528,4590,4671,4763,4861,4962,5063,5080]],["bright",0,3.9192,[8208,8300,8393,8491,8595,8709,8829,8944,9044,9121,9187,9203],[5090,5011,4933,4861,4800,4758,4760,4797,4864,4958,5059,5085]]]]].forEach(([naam, lijnen]) => {
+    GROUPS[naam] = { lines: lijnen.map(([tone, depth, order, px, py]) => ({ group: naam, tone, depth, order, px: Float32Array.from(px, (v) => v / 10), py: Float32Array.from(py, (v) => v / 10) })) };
+  });
+  // the copies: every point turned about the source's summit and scaled towards the base line
+  COPIES.forEach((c) => {
+    const src = GROUPS[c.from], o = src.lines[0];
+    const x0 = o.px[peakIndex(o.py)], dir = c.mirror ? -1 : 1;
+    const g = GROUPS[c.name] = { lines: [], copy: true };
+    src.lines.filter((s, k) => k % c.every === 0).forEach((s) => {
+      const n = s.px.length, px = new Float32Array(n), py = new Float32Array(n);
+      for (let j = 0; j < n; j++) {
+        const q = c.mirror ? n - 1 - j : j;   // every line keeps running left to right
+        px[j] = c.cx + dir * c.scale * (s.px[q] - x0);
+        py[j] = ART_BASE - c.scale * c.flat * (ART_BASE - s.py[q]);
+      }
+      g.lines.push({ group: c.name, tone: c.tone, alpha: c.alpha, depth: c.depth - 0.5 * (o.depth - s.depth), order: s.order, px, py });
+    });
+  });
+
+  // per mountain: its layer (clipped where nearer mountains stand in front of it) and how it moves. Its lines are drawn
+  // in bands of equal softness: one path and one blur per band, however many lines.
+  const ALL_LINES = [], BANDS = [];
+  ORDER.forEach((name, gi) => {
+    const g = GROUPS[name], o = g.lines[0];
+    g.name = name;
+    let top = Infinity, xMin = Infinity, xMax = -Infinity;
+    for (let j = 0; j < o.px.length; j++) { top = Math.min(top, o.py[j]); xMin = Math.min(xMin, o.px[j]); xMax = Math.max(xMax, o.px[j]); }
+    g.travel = ART_BASE - top + 10;      // hides the whole mountain below the base line
+    g.peakX = o.px[peakIndex(o.py)];
+    g.reach = Math.max(g.peakX - xMin, xMax - g.peakX);
+    g.xMin = xMin; g.xMax = xMax;
+    g.cut = el('path', null, el('clipPath', { id: 'rv-mc' + gi, clipPathUnits: 'userSpaceOnUse' }, defs));
+    g.clipRef = `url(#rv-mc${gi})`;
+    g.layer = el('g', null, mountainClip);
+    g.bands = [];
+    const byKey = {};
+    g.lines.forEach((ln, k) => {
+      // the summit leads, the flanks trail it: a fixed lag per point
+      ln.lag = Float32Array.from(ln.px, (x) => Math.pow(Math.min(1, Math.abs(x - g.peakX) / g.reach), 1.5));
+      ln.pre = Array.from(ln.px, (x, j) => (j ? 'L' : 'M') + x.toFixed(1) + ' ');
+      ln.isOutline = k === 0;
+      const key = Math.round(DEPTH_BLUR * Math.pow(g.copy ? o.depth : ln.depth, 1.4) * 2) / 2;
+      let b = byKey[key];
+      if (!b) {
+        b = byKey[key] = { blurPx: key, tone: ln.tone, lines: [] };
+        b.wrap = el('g', null, g.layer);
+        if (key > 0.05) {
+          const id = `rv-mb${gi}_${g.bands.length}`;
+          const f = el('filter', { id, filterUnits: 'userSpaceOnUse', x: xMin - 60, y: top - 60, width: xMax - xMin + 120, height: ART_BASE - top + 120, 'color-interpolation-filters': 'sRGB' }, defs);
+          b.blurNode = el('feGaussianBlur', { stdDeviation: 1 }, f);
+          b.wrap.setAttribute('filter', `url(#${id})`);
+        }
+        b.node = el('path', null, b.wrap);
+        if (ln.alpha) b.node.setAttribute('stroke-opacity', ln.alpha);
+        g.bands.push(b);
+        BANDS.push(b);
+      }
+      b.lines.push(ln);
+      ALL_LINES.push(ln);
+    });
+  });
+
+  // What stays visible of a mountain behind others: everything above their outlines (x, y pairs, left to right).
+  // Their highest outline is traced on a grid; the result is one simple shape, used as a clip (much lighter than a mask).
+  const ENV_STEP = 4;
+  const ALL_VISIBLE = 'M-3000 -3000H4000V3000H-3000Z';
+  function visibleAbove(outlines) {
+    const list = outlines.filter(Boolean);
+    if (!list.length) return ALL_VISIBLE;
+    let x0 = Infinity, x1 = -Infinity;
+    list.forEach((a) => { x0 = Math.min(x0, a[0]); x1 = Math.max(x1, a[a.length - 2]); });
+    const n = Math.floor((x1 - x0) / ENV_STEP) + 1;
+    const env = new Float32Array(n).fill(3000);
+    list.forEach((a) => {
+      const last = a.length / 2 - 1, xe = a[a.length - 2];
+      let i = 0;
+      for (let k = Math.max(0, Math.ceil((a[0] - x0) / ENV_STEP)); k < n; k++) {
+        const x = x0 + k * ENV_STEP;
+        if (x > xe) break;
+        while (i < last - 1 && a[2 * i + 2] < x) i++;
+        const xa = a[2 * i], xb = a[2 * i + 2];
+        const y = xb > xa ? a[2 * i + 1] + (a[2 * i + 3] - a[2 * i + 1]) * clamp01((x - xa) / (xb - xa)) : a[2 * i + 1];
+        if (y < env[k]) env[k] = y;
+      }
+    });
+    let d = `M-3000 -3000H4000V3000H${(x0 + (n - 1) * ENV_STEP).toFixed(1)}`;
+    for (let k = n - 1; k >= 0; k--) d += `L${(x0 + k * ENV_STEP).toFixed(1)} ${env[k].toFixed(2)}`;
+    return d + `L${x0.toFixed(1)} 3000H-3000Z`;
+  }
+
+  // word: wordFrame holds what hides the word (the horizon, the mountains in front of it), in frame coordinates;
+  // wordLayer inside it places the word (smaller in Zweven)
+  const wordFrame = el('g', null, scene);
+  const wordBehind = el('g', null, wordFrame);
+  const wordLayer = el('g', null, wordBehind);
+  const pieceNodes = PIECES.map((pc, k) => {
+    const wrap = el('g', null, wordLayer);
+    const mover = el('g', null, wrap);
+    const path = el('path', { d: pc.d, transform: `scale(${S})` }, mover);
+    return { wrap, mover, path, blur: blurs[k], pc };
+  });
+  // The stripe is small (about 6 px high on the stage): once it lies still, its edges go on whole screen pixels, so it
+  // stays crisp at any size. Moving, it keeps its exact shape.
+  const dotNode = pieceNodes.find((n) => n.pc.kind === 'dot');
+  const DOT_D = dotNode.path.getAttribute('d');
+  function snapStripe(atRest) {
+    const p = dotNode.path;
+    let d = DOT_D;
+    const m = atRest && p.getScreenCTM();
+    if (m) {
+      const dpr = window.devicePixelRatio || 1;
+      const sx = m.a * dpr, sy = m.d * dpr, tx = m.e * dpr, ty = m.f * dpr;   // font units -> device pixels
+      const snap = (v, s, t) => (Math.round(v * s + t) - t) / s;
+      const x0 = snap(R_DOT[0], sx, tx), x1 = snap(R_DOT[1], sx, tx), y0 = snap(-R_DOT[3], sy, ty);
+      const y1 = Math.max(snap(-R_DOT[2], sy, ty), y0 + 1 / sy);
+      d = `M${x0.toFixed(4)} ${y0.toFixed(4)}H${x1.toFixed(4)}V${y1.toFixed(4)}H${x0.toFixed(4)}Z`;
+    }
+    if (p.getAttribute('d') !== d) p.setAttribute('d', d);
+  }
+  // Zweven: the word rises from behind the mountains, so it only shows above their outlines
+  const wordCut = el('path', null, el('clipPath', { id: 'rv-wordclip', clipPathUnits: 'userSpaceOnUse' }, defs));
+
+  /* ---------- shared pieces ---------- */
+  // grain for the verloop: grey noise, laid over it in overlay at 35%
+  function grainTile() {
+    const n = 440, cv = document.createElement('canvas');
+    cv.width = cv.height = n;
+    const ctx = cv.getContext('2d'), img = ctx.createImageData(n, n), px = img.data, rand = rng(11);
+    for (let i = 0; i < n * n; i++) {
+      const v = Math.round(128 + (rand() - 0.5) * 150);
+      px[i * 4] = px[i * 4 + 1] = px[i * 4 + 2] = v;
+      px[i * 4 + 3] = 255;
+    }
+    ctx.putImageData(img, 0, 0);
+    return cv.toDataURL('image/png');
+  }
+  let scheme = SCHEMES.light;
+
+  function applyScheme(name) {
+    scheme = SCHEMES[name];
+    if (scheme.verloop) {
+      if (!grainImg.getAttribute('href')) grainImg.setAttribute('href', grainTile());
+      bgPlain.setAttribute('display', 'none');
+      bgVerloop.removeAttribute('display');
+    } else {
+      bgVerloop.setAttribute('display', 'none');
+      bgPlain.removeAttribute('display');
+      bgStops.forEach((s, i) => s.setAttribute('stop-color', scheme.bg[i]));
+    }
+    const tone = { ...scheme, mid2: mixHex(scheme.mint, scheme.deep, 0.3) };
+    BANDS.forEach((b) => b.node.setAttribute('stroke', tone[b.tone]));
+    shadowStops.forEach((st, i) => { st.setAttribute('stop-color', scheme.shadow); st.setAttribute('stop-opacity', (SHADOW_PROFILE[i][1] * scheme.shadowAlpha).toFixed(4)); });
+    pieceNodes.forEach((n) => n.path.setAttribute('fill', n.pc.kind === 'dot' ? scheme.dot : scheme.word));
+  }
+
+  function setPush(t, dur) {
+    // slow push-in over the whole piece, settled well before the end
+    const k = 0.972 + 0.028 * E.outCubic(clamp01(t / dur));
+    scene.setAttribute('transform', `translate(${CX} ${CY}) scale(${k.toFixed(5)}) translate(${-CX} ${-CY})`);
+  }
+
+  // oy: how far the letter is below its place, so the blur's region goes with it
+  function setBlur(k, sx, sy, oy) {
+    const n = pieceNodes[k];
+    if (sx < 0.04 && sy < 0.04) {
+      n.wrap.removeAttribute('filter');
+    } else {
+      n.blur.gb.setAttribute('stdDeviation', `${sx.toFixed(3)} ${sy.toFixed(3)}`);
+      n.blur.f.setAttribute('y', (BASE_Y - 520 + (oy || 0)).toFixed(1));
+      n.wrap.setAttribute('filter', `url(#rv-lf${k})`);
+    }
+  }
+
+  /* ---------- horizon and layout ---------- */
+  const HORIZON_TEXT = {
+    schaduw: 'Horizon: alleen een zachte schaduw naar boven, die de indruk van een vouw geeft. Hij loopt vanuit het midden open, wordt naar de zijkanten zachter en verdwijnt aan het eind.',
+    onderkantSmal: 'Zoals Onderkant, maar met alleen de berg van parnas.ai, zonder bergen aan de zijkanten: hij komt van onder uit beeld omhoog en zakt weer weg. Daarna rijst het woord naar het midden.',
+    onderkant: 'Alles komt van onder uit beeld omhoog: een brede bergketen op de onderrand, zoals op parnas.ai, met meer toppen achter en naast elkaar. Daarna rijst het woord naar het midden.'
+  };
+  const ZWEVEN_TEXT = {
+    schaduw: 'De bergen staan op een zachte schaduw, als een vouw.',
+    onderkantSmal: 'De berg van parnas.ai staat op de onderrand, zonder bergen aan de zijkanten.',
+    onderkant: 'De brede bergketen staat op de onderrand, zoals op parnas.ai.'
+  };
+  let horizonStyle = 'onderkant';       // the standard: the wide range on the bottom edge
+  const show = (node, on) => (on ? node.removeAttribute('display') : node.setAttribute('display', 'none'));
+
+  let horY = HOR_Y;
+  function setHorizonY(y) {
+    horY = y;
+    hclipRect.setAttribute('height', y + 600);
+    shadowGrad.setAttribute('cy', y);
+    shadowRect.setAttribute('y', y - 140);
+  }
+
+  // Where the mountains stand: on the horizon (the drawing from the site) or on the bottom edge of the frame (the wider
+  // range). s: size (site units -> px); base: the screen y of their base line; shadow: its half width and height factor.
+  // Zweven also places the smaller word.
+  const LAYOUT = {
+    berg: { s: MS, base: HOR_Y, groups: DRAWING, shadow: [640, 1] },
+    bergOnder: { s: 1.0, base: 1090, groups: ORDER },
+    bergOnderSmal: { s: 1.0, base: 1090, groups: DRAWING },
+    zweven: { s: MS, base: 790, groups: DRAWING, word: { k: 0.74, base: 396 }, shadow: [560, 1] },
+    zwevenOnder: { s: 0.84, base: 1090, groups: ORDER, word: { k: 0.74, base: 586 } },
+    zwevenOnderSmal: { s: 0.84, base: 1090, groups: DRAWING, word: { k: 0.74, base: 586 } }
+  };
+  let layout = LAYOUT.berg, shown = DRAWING;
+  function setLayout(L) {
+    layout = L;
+    const tf = `translate(${(CX - ART_CX * L.s).toFixed(3)} ${(L.base - ART_BASE * L.s).toFixed(3)}) scale(${L.s})`;
+    mountain.setAttribute('transform', tf);
+    wordCut.setAttribute('transform', tf);
+    mountainClip.setAttribute('stroke-width', (LINE_W / L.s).toFixed(4));   // the same thickness on the stage at any size
+    BANDS.forEach((b) => b.blurNode && b.blurNode.setAttribute('stdDeviation', (b.blurPx / L.s).toFixed(3)));
+    shown = ORDER.filter((n) => L.groups.includes(n));
+    ORDER.forEach((n) => show(GROUPS[n].layer, shown.includes(n)));
+    // each mountain is hidden behind the nearer ones that overlap it
+    shown.forEach((n, i) => {
+      const g = GROUPS[n];
+      g.cutters = shown.slice(i + 1).filter((m) => GROUPS[m].xMax > g.xMin && GROUPS[m].xMin < g.xMax);
+      g.lastCut = null;
+      if (g.cutters.length) g.layer.setAttribute('clip-path', g.clipRef); else g.layer.removeAttribute('clip-path');
+    });
+  }
+  const atBottom = () => horizonStyle !== 'schaduw';    // Onderkant and Onderkant smal: up from the bottom edge
+  function applyLayout() {
+    const bottom = atBottom(), narrow = horizonStyle === 'onderkantSmal';   // narrow: only the drawing from the site
+    if (variant === BERG) setLayout(!bottom ? LAYOUT.berg : narrow ? LAYOUT.bergOnderSmal : LAYOUT.bergOnder);
+    else setLayout(!bottom ? LAYOUT.zweven : narrow ? LAYOUT.zwevenOnderSmal : LAYOUT.zwevenOnder);
+    setHorizonY(layout.base);
+    const w = layout.word;
+    if (w) {
+      wordLayer.setAttribute('transform', `translate(${CX} ${w.base}) scale(${w.k}) translate(${-CX} ${-BASE_Y})`);
+      // start fully hidden: below the horizon, or below the bottom edge of the frame
+      w.rise = ((bottom ? 1080 : layout.base) + 118 * w.k + 10 - w.base) / w.k;
+      wordBehind.setAttribute('clip-path', 'url(#rv-wordclip)');
+    } else {
+      wordLayer.removeAttribute('transform');
+      wordBehind.removeAttribute('clip-path');
+    }
+    if (bottom) wordFrame.removeAttribute('clip-path'); else wordFrame.setAttribute('clip-path', 'url(#rv-hclip)');
+  }
+
+  // Mountains rise back to front and (in Berg) sink front to back. Each line bends while it moves: the summit leads
+  // on the way up and the flanks trail it (drag and follow-through), settling with a soft spring; on the way down
+  // the flanks go first and the summit lingers. Inside a mountain the outline leads and its inner lines follow.
+  // T: per mountain [rise start, sink start, sink length] in s; without a sink start it stays.
+  const RISE_DRAG = 0.34, SINK_DRAG = 0.18;
+  function tabulate(f, t1, n, endValue) {   // f on [0, t1] in n steps, read back with linear interpolation
+    const v = new Float32Array(n + 2);
+    for (let i = 0; i <= n; i++) v[i] = f((t1 * i) / n);
+    v[n + 1] = v[n];
+    const k = n / t1, end = endValue === undefined ? v[n] : endValue;
+    return (t) => {
+      if (t <= 0) return 0;
+      if (t >= t1) return end;
+      const x = t * k, i = x | 0;
+      return v[i] + (v[i + 1] - v[i]) * (x - i);
+    };
+  }
+  const RISE_T = 2.4;                    // the spring has settled to within a hundredth of a unit by then
+  const riseCurve = tabulate(SPRING.mountain, RISE_T, 2400, 1);
+  const sinkCurve = tabulate(E.inOut, 1, 2048);
+  // After the reveal the range breathes, barely: a slow swell runs through each mountain from left to right and its
+  // lines follow one another a little late. The summits move most and the foot not at all; it fades in after the reveal.
+  // a: drawing units at the summit (about five pixels on a laptop), period: seconds per swell.
+  const BREATH = { a: 7, period: 9, wave: 0.0045, follow: 0.24, rise: 280, fadeIn: 3 };
+  let idleT = 0;                         // seconds the logo has been at rest and breathing; 0: still
+  function breathe(x, y, k) {
+    const lift = clamp01((ART_BASE - y) / BREATH.rise), fade = idleT < BREATH.fadeIn ? E.inOut(idleT / BREATH.fadeIn) : 1;
+    return BREATH.a * fade * lift * Math.sin((2 * Math.PI * idleT) / BREATH.period - x * BREATH.wave - k * BREATH.follow);
+  }
+  function drawMountains(t, T, gate) {
+    const shapes = {};
+    shown.forEach((name) => {
+      const g = GROUPS[name];
+      const [u0, d0, dd] = T[name];
+      g.bands.forEach((b) => {
+        let all = '';
+        b.lines.forEach((ln) => {
+          const k = ln.order;
+          const xs = ln.px, ys = ln.py, lag = ln.lag, pre = ln.pre, n = xs.length;
+          const ru = t - u0 - 0.075 * k, rd = d0 === undefined ? null : t - (d0 - 0.045 * k);
+          if (ru - RISE_DRAG >= RISE_T && (rd === null || rd + SINK_DRAG <= 0) && idleT > 0) {   // at rest and breathing
+            const keep = ln.isOutline ? [] : null;
+            let d = '';
+            for (let j = 0; j < n; j++) {
+              const y = ys[j] - breathe(xs[j], ys[j], k);
+              d += pre[j] + Math.round(y * 100) / 100;
+              if (keep) keep.push(xs[j], y);
+            }
+            if (keep) shapes[name] = keep;
+            if (gate) all += d;
+            return;
+          }
+          if (ru - RISE_DRAG >= RISE_T && (rd === null || rd + SINK_DRAG <= 0)) {   // at rest: its shape as drawn
+            if (!ln.restD) ln.restD = Array.from(ys, (y, j) => pre[j] + Math.round(y * 100) / 100).join('');
+            if (ln.isOutline) shapes[name] = ln.restKeep || (ln.restKeep = Array.from({ length: 2 * n }, (v, i) => (i % 2 ? ys[i >> 1] : xs[i >> 1])));
+            if (gate) all += ln.restD;
+            return;
+          }
+          const keep = ln.isOutline ? [] : null;
+          let d = '', seen = false;
+          for (let j = 0; j < n; j++) {
+            const up = riseCurve(ru - RISE_DRAG * lag[j]);
+            const down = rd === null ? 0 : sinkCurve((rd + SINK_DRAG * lag[j]) / dd);
+            const y = ys[j] + g.travel * (1 - up * (1 - down));
+            if (y < ART_BASE + 1) seen = true;
+            d += pre[j] + Math.round(y * 100) / 100;
+            if (keep) keep.push(xs[j], y);
+          }
+          if (keep) shapes[name] = seen ? keep : null;
+          if (seen && gate) all += d;
+        });
+        if (b.lastD !== all) { b.node.setAttribute('d', all); b.lastD = all; }   // once settled, nothing to redraw
+      });
+    });
+    shown.forEach((name) => {
+      const g = GROUPS[name];
+      if (!g.cutters.length) return;
+      const d = visibleAbove(g.cutters.map((m) => shapes[m]));
+      if (g.lastCut !== d) { g.cut.setAttribute('d', d); g.lastCut = d; }
+    });
+    return shapes;
+  }
+
+  // The shadow: it opens from the centre and deepens a little as it goes. shadowOut: when it fades (Infinity: it stays);
+  // its size comes from the layout. Onderkant and Onderkant smal have none.
+  function drawHorizon(t, grow, shadowOut) {
+    const on = horizonStyle === 'schaduw';
+    show(shadowRect, on);
+    if (!on) return;
+    const [w, h] = layout.shadow;
+    const rx = Math.max(1, w * grow), ry = 92 * h * (0.45 + 0.55 * grow);
+    shadowGrad.setAttribute('r', ry.toFixed(3));
+    shadowGrad.setAttribute('gradientTransform', `translate(${CX} ${horY}) scale(${(rx / ry).toFixed(4)} 1) translate(${-CX} ${-horY})`);
+    shadowRect.setAttribute('opacity', (grow < 0.002 ? 0 : 1 - E.inOut(prog(t, shadowOut, 0.7))).toFixed(4));
+  }
+
+  // the stripe falls onto the r, makes a tiny hop and lies still (its shape never changes)
+  function dotState(dt) {
+    const FALL = 0.24, H = 34;
+    if (dt <= 0) return { y: -H, op: 0 };
+    if (dt < FALL) { const k = dt / FALL; return { y: -H * (1 - k * k), op: E.outQuad(clamp01(dt / 0.09)) }; }
+    const s = dt - FALL;
+    return { y: -5 * Math.exp(-s / 0.07) * Math.max(0, Math.sin(Math.PI * s / 0.15)), op: 1 };
+  }
+  // letters spring up (vertical motion blur from their speed); then the stripe lands on the r
+  function drawWord(t, letterY, dotT) {
+    pieceNodes.forEach((n, k) => {
+      const pc = n.pc;
+      if (pc.kind === 'whole') {
+        const y = letterY(pc.li, t);
+        const vUp = (letterY(pc.li, t - 1 / 240) - y) * 240;   // px per second, positive while rising
+        n.mover.setAttribute('transform', `translate(${pc.l.px.toFixed(3)} ${(BASE_Y + y).toFixed(3)})`);
+        setBlur(k, 0, Math.min(6, Math.abs(vUp) * 0.0028), y);
+      } else {
+        const st = dotState(t - dotT);
+        n.wrap.setAttribute('opacity', st.op.toFixed(4));
+        n.mover.setAttribute('transform', `translate(${pc.l.px.toFixed(3)} ${(BASE_Y + st.y).toFixed(3)})`);
+      }
+    });
+  }
+
+  /* ---------- Berg ---------- */
+  const BERG = {
+    duration: 6.2,
+    DOT_T: 3.62,
+    caption: '<strong>Berg.</strong> De bergen van parnas.ai rijzen laag voor laag op achter de horizon, met de verre lijnen onscherp voor diepte. Dan zakken ze weg, veren de letters omhoog en valt het groene streepje op de r: ai.',
+    htext: HORIZON_TEXT,
+    T: {
+      farFarL: [0.3, 3.05, 0.9], farFarR: [0.36, 3.1, 0.9],
+      farL: [0.45, 2.95, 0.9], farR: [0.5, 3.0, 0.9],
+      midL: [0.6, 2.85, 0.85], midR: [0.64, 2.88, 0.85],
+      mid: [0.7, 2.75, 0.82],
+      frontL: [0.88, 2.6, 0.8], frontR: [0.92, 2.62, 0.8],
+      front: [0.95, 2.55, 0.78]
+    },
+    enter() { scene.insertBefore(wordFrame, mountain.nextSibling); },   // the word comes up in front
+    STAGGER: [0, 0.06, 0.115, 0.175, 0.225, 0.28],
+    stripeAtRest(t) { return t - BERG.DOT_T > 0.74; },
+    letterY(i, t) {
+      const far = atBottom();
+      return (far ? RISE_FAR : RISE) * (1 - (far ? SPRING.letterFar : SPRING.letter)(t - (3.0 + BERG.STAGGER[i])));
+    },
+    render(t) {
+      setPush(t, this.duration);
+      // the shadow grows from the centre, later fades; the mountains show while it is there
+      const grow = E.grow(prog(t, 0.15, 0.88));
+      const retract = E.inOut(prog(t, 3.95, 0.62));
+      const half = 590 * grow * (1 - retract);
+      drawHorizon(t, grow, 3.95);
+      drawMountains(t, this.T, half >= 2);
+      drawWord(t, this.letterY, this.DOT_T);
+    }
+  };
+
+  /* ---------- Zweven ---------- */
+  // The mountains and the word come up together. The word, smaller, rises from behind the peaks and stays floating
+  // above them; the mountains stay too.
+  const ZWEVEN = {
+    duration: 5.4,
+    DOT_T: 2.62,
+    caption: '<strong>Zweven.</strong> De bergen en het woord komen tegelijk op: parnas, iets kleiner, rijst achter de toppen vandaan en blijft erboven zweven. Dan valt het groene streepje op de r.',
+    htext: ZWEVEN_TEXT,
+    T: {
+      farFarL: [0.12], farFarR: [0.18], farL: [0.24], farR: [0.3],
+      midL: [0.38], midR: [0.42], mid: [0.46],
+      frontL: [0.62], frontR: [0.66], front: [0.7]
+    },
+    enter() { scene.insertBefore(wordFrame, mountain); },                // the word stands behind the mountains
+    STAGGER: [0.05, 0, 0.08, 0.12, 0.17, 0.23],
+    stripeAtRest(t) { return t - ZWEVEN.DOT_T > 0.74; },
+    letterY(i, t) {
+      return layout.word.rise * (1 - SPRING.float(t - (0.62 + ZWEVEN.STAGGER[i])));
+    },
+    render(t) {
+      setPush(t, this.duration);
+      const grow = E.grow(prog(t, 0.06, 0.85));
+      drawHorizon(t, grow, Infinity);
+      const shapes = drawMountains(t, this.T, true);
+      const cut = visibleAbove(shown.map((n) => shapes[n]));
+      if (wordCut.lastD !== cut) { wordCut.setAttribute('d', cut); wordCut.lastD = cut; }
+      // once it has settled, the word keeps drifting up a few px: it floats, the mountains stand
+      const w = layout.word, drift = -5 * E.inOutSine(prog(t, 1.9, 3.3));
+      wordLayer.setAttribute('transform', `translate(${CX} ${(w.base + drift).toFixed(3)}) scale(${w.k}) translate(${-CX} ${-BASE_Y})`);
+      drawWord(t, this.letterY, this.DOT_T);
+    }
+  };
+
+  const VARIANTS = { berg: BERG, zweven: ZWEVEN };
+
+  
+  /* ---------- player for the site header ----------
+     The standard of the design system: Zweven, on the wide range at the bottom edge, on the dark verloop. It plays once
+     by itself when the header comes into view; with reduced motion on, the logo stands at rest at once. */
+  let variant = ZWEVEN, playing = false, startAt = 0, klok = 0, current = 0, played = false;
+  const calm = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
+  function renderAt(t) {
+    current = Math.max(0, Math.min(variant.duration, t));
+    teken(current);
+  }
+  function tick(now) {
+    if (!playing) return;
+    klok += Math.min(50, Math.max(0, now - (startAt || now))); startAt = now;
+    const t = klok / 1000;
+    if (t >= variant.duration) { playing = false; renderAt(variant.duration); startBreath(); return; }
+    renderAt(t);
+    requestAnimationFrame(tick);
+  }
+  function play() {
+    played = true;
+    startAt = 0; klok = 0;
+    renderAt(0);
+    if (!playing) { playing = true; requestAnimationFrame(tick); }
+  }
+  // After the reveal the mountains keep breathing, barely (see breathe in the engine). Only while the header is in view
+  // and the page is visible, at about 30 frames a second, which is plenty for so slow a movement; never with reduced motion.
+  let breathRaf = 0, breathLast = 0, inView = true;
+  function breathTick(now) {
+    breathRaf = 0;
+    if (!inView || document.hidden) { breathLast = 0; return; }
+    if (!breathLast) breathLast = now;
+    if (now - breathLast >= 30) {
+      idleT += Math.min(0.1, (now - breathLast) / 1000);
+      breathLast = now;
+      teken(variant.duration);
+    }
+    breathRaf = requestAnimationFrame(breathTick);
+  }
+  function startBreath() { if (calm.matches || breathRaf || playing || !played) return; breathRaf = requestAnimationFrame(breathTick); }
+  if ('IntersectionObserver' in window) new IntersectionObserver((es) => { inView = es.some((en) => en.isIntersecting); if (inView) startBreath(); }).observe(root);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) startBreath(); });
+  // the page can ask for another standard: data-scheme (dark or light) and data-horizon on the stage's root
+  horizonStyle = root.dataset.horizon || 'onderkant';
+  variant.enter(); applyLayout(); applyScheme(root.dataset.scheme || 'dark');
+  /* ---------- lichte tekenaar (parnas.ai, topversie) ----------
+     De bergen en het woordmerk op één canvas in plaats van in SVG. De telefoon hoeft per beeldje geen onscherptefilters,
+     uitsnijdingen en korrellaag meer te berekenen: de achtergrond is een stilstaande laag, een berg wist wat erachter ligt,
+     en een zachte lijn bestaat uit een paar doorschijnende streken die samen het verloop van de onscherpte volgen. */
+  const doek = document.createElement('canvas'), pen = doek.getContext('2d');
+  doek.setAttribute('aria-hidden', 'true');
+  doek.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;display:block';
+  svg.after(doek);
+  scene.remove();
+  defs.querySelectorAll('filter,clipPath').forEach((n) => n.remove());
+  const TINT = { ...scheme, mid2: mixHex(scheme.mint, scheme.deep, 0.3) };
+  const LETTERPAD = PIECES.map((pc) => new Path2D(pc.d));
+  // de streken voor een lijn van breedte w met onscherpte s: [breedte, dekking], van buiten naar binnen
+  function streken(w, s) {
+    if (s < 0.05) return [[w, 1]];
+    if (s < 0.6) return [[w * 1.12, 0.92]];      // zo licht onscherp dat een iets zachtere streek volstaat
+    const phi = (x) => 1 / (1 + Math.exp(-1.702 * x)), licht = (r) => phi((r + w / 2) / s) - phi((r - w / 2) / s);
+    const n = s < 1.1 ? 2 : s < 2.1 ? 3 : 4, R = w / 2 + (s < 1.1 ? 1.3 : 1.9) * s, uit = [];
+    let door = 1;
+    for (let i = 0; i < n; i++) {
+      const buiten = R * (1 - i / n), doel = licht(R * (1 - (i + 0.5) / n)), a = 1 - (1 - doel) / door;
+      if (a > 0.002) { uit.push([2 * buiten, a]); door *= 1 - a; }
+    }
+    return uit;
+  }
+  let beeld = null;                      // schaal en plaats van het ontwerp op het canvas
+  function pasDoek() {
+    const W = root.clientWidth, H = root.clientHeight;
+    if (!W || !H) return;
+    const dpr = Math.min(2, window.devicePixelRatio || 1), bw = Math.round(W * dpr), bh = Math.round(H * dpr);
+    if (doek.width !== bw || doek.height !== bh) { doek.width = bw; doek.height = bh; }
+    const [vx, vy, vw, vh] = svg.getAttribute('viewBox').split(' ').map(Number), s = Math.max(bw / vw, bh / vh);
+    beeld = { s, x: (bw - vw * s) / 2 - vx * s, y: bh - (vy + vh) * s, bw, bh };
+  }
+  function lijn(ln, g, t, u0, ls, j0, j1) {   // hoogtes van een lijn op tijd t; null als hij nog onder de rand ligt
+    const ru = t - u0 - 0.075 * ln.order, rust = ru - RISE_DRAG >= RISE_T, ys = ln.py, uit = ln.nu || (ln.nu = new Float32Array(ys.length));
+    let gezien = false;
+    for (let j = j0; j <= j1; j++) {
+      const y = rust ? (idleT > 0 ? ys[j] - breathe(ln.px[j], ys[j], ln.order) : ys[j]) : ys[j] + g.travel * (1 - riseCurve(ru - RISE_DRAG * ln.lag[j]));
+      uit[j] = y;
+      if (y < ART_BASE + 1) gezien = true;
+    }
+    return gezien ? uit : null;
+  }
+  function spoor(p, xs, ys, j0, j1) {        // vloeiend door de punten
+    p.moveTo(xs[j0], ys[j0]);
+    for (let j = j0 + 1; j < j1; j++) p.quadraticCurveTo(xs[j], ys[j], (xs[j] + xs[j + 1]) / 2, (ys[j] + ys[j + 1]) / 2);
+    p.lineTo(xs[j1], ys[j1]);
+  }
+  function teken(t) {
+    if (!beeld) pasDoek();
+    if (!beeld) return;
+    const { s, x, y, bw, bh } = beeld, k = 0.972 + 0.028 * E.outCubic(clamp01(t / variant.duration));
+    const zs = s * k, zx = x + s * CX * (1 - k), zy = y + s * CY * (1 - k);   // ontwerp -> canvas, met de trage zoom
+    pen.setTransform(1, 0, 0, 1, 0, 0);
+    pen.globalCompositeOperation = 'source-over'; pen.globalAlpha = 1;
+    pen.clearRect(0, 0, bw, bh);
+
+    // het woord, achter de bergen; bewegingsonscherpte = enkele doorschijnende afdrukken die samen precies dekken
+    const w = layout.word, drift = -5 * E.inOutSine(prog(t, 1.9, 3.3));
+    const ws = zs * w.k, wx = zx + zs * CX * (1 - w.k), wy = zy + zs * (w.base + drift - BASE_Y * w.k);
+    PIECES.forEach((pc, i) => {
+      const px = wx + ws * pc.l.px;
+      if (pc.kind === 'whole') {
+        const h = ZWEVEN.letterY(pc.li, t), snel = (ZWEVEN.letterY(pc.li, t - 1 / 240) - h) * 240, vaag = Math.min(6, Math.abs(snel) * 0.0028);
+        pen.fillStyle = scheme.word;
+        const n = vaag < 0.4 ? 1 : 5;
+        pen.globalCompositeOperation = n > 1 ? 'lighter' : 'source-over'; pen.globalAlpha = 1 / n;
+        for (let q = 0; q < n; q++) {
+          pen.setTransform(ws * S, 0, 0, ws * S, px, wy + ws * (BASE_Y + h + (n > 1 ? (q - 2) * 0.7 * vaag : 0)));
+          pen.fill(LETTERPAD[i]);
+        }
+      } else {
+        const st = dotState(t - ZWEVEN.DOT_T);
+        if (st.op <= 0) return;
+        pen.globalCompositeOperation = 'source-over'; pen.globalAlpha = st.op; pen.fillStyle = scheme.dot;
+        const f = ws * S, oy = wy + ws * (BASE_Y + st.y);
+        let x0 = px + R_DOT[0] * f, x1 = px + R_DOT[1] * f, y0 = oy - R_DOT[3] * f, y1 = oy - R_DOT[2] * f;
+        if (t >= variant.duration) { x0 = Math.round(x0); x1 = Math.round(x1); y0 = Math.round(y0); y1 = Math.max(Math.round(y1), y0 + 1); }   // in rust op hele pixels
+        pen.setTransform(1, 0, 0, 1, 0, 0);
+        pen.fillRect(x0, y0, x1 - x0, y1 - y0);
+      }
+    });
+
+    // de bergen, van achter naar voren
+    const L = layout, ls = zs * L.s, lx = zx + zs * (CX - ART_CX * L.s), ly = zy + zs * (L.base - ART_BASE * L.s);
+    const links = -lx / ls - 12, rechts = (bw - lx) / ls + 12;
+    pen.setTransform(ls, 0, 0, ls, lx, ly);
+    pen.lineCap = 'round'; pen.lineJoin = 'round';
+    shown.forEach((naam) => {
+      const g = GROUPS[naam], u0 = ZWEVEN.T[naam][0];
+      g.bands.forEach((b) => { b.pad = null; });
+      let omtrek = null;
+      g.bands.forEach((b) => b.lines.forEach((ln) => {
+        const xs = ln.px, n = xs.length - 1;
+        let j0 = 0, j1 = n;
+        while (j0 < n && xs[j0 + 1] < links) j0++;
+        while (j1 > 0 && xs[j1 - 1] > rechts) j1--;
+        if (j1 - j0 < 2) return;
+        const ys = lijn(ln, g, t, u0, ls, j0, j1);
+        if (!ys) return;
+        spoor(b.pad || (b.pad = new Path2D()), xs, ys, j0, j1);
+        if (ln.isOutline) { omtrek = new Path2D(); spoor(omtrek, xs, ys, j0, j1); omtrek.lineTo(xs[j1], 3000); omtrek.lineTo(xs[j0], 3000); omtrek.closePath(); }
+      }));
+      if (omtrek) { pen.globalCompositeOperation = 'destination-out'; pen.globalAlpha = 1; pen.fill(omtrek); pen.globalCompositeOperation = 'source-over'; }
+      g.bands.forEach((b) => {
+        if (!b.pad) return;
+        const dek = b.lines[0].alpha || 1;
+        pen.strokeStyle = TINT[b.tone];
+        (b.streken || (b.streken = streken(LINE_W / L.s, b.blurPx / L.s))).forEach(([breed, a]) => { pen.lineWidth = breed; pen.globalAlpha = a * dek; pen.stroke(b.pad); });
+      });
+    });
+  }
+  // on a narrow screen the camera steps back, so the whole word stays in view; the light fills the room above it
+  const VMIN = 640;
+  backdrop.querySelectorAll('rect').forEach((r) => { r.setAttribute('y', -2400); r.setAttribute('height', 3480); });
+  function frame() {
+    const W = root.clientWidth, H = root.clientHeight;
+    if (!W || !H) return;
+    if (W / Math.max(W / 1920, H / 1080) >= VMIN) { svg.setAttribute('viewBox', '0 0 1920 1080'); return; }
+    const h = H * VMIN / W;
+    svg.setAttribute('viewBox', `${960 - VMIN / 2} ${(1080 - h).toFixed(2)} ${VMIN} ${h.toFixed(2)}`);
+  }
+  frame(); pasDoek();
+  window.addEventListener('resize', () => { frame(); pasDoek(); if (!playing) teken(current); });
+  if (calm.matches) renderAt(variant.duration);
+  else {
+    renderAt(0);
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((es) => { if (es.some((en) => en.isIntersecting) && !played) { io.disconnect(); play(); } }, { threshold: 0.35 });
+      io.observe(root);
+    } else renderAt(variant.duration);
+  }
+  // for checks: draw any moment
+  window.parnasKop = { renderAt: (t) => { playing = false; renderAt(t); return current; }, play, duration: variant.duration, scheme: (n) => { applyScheme(n); renderAt(current); },
+    adem: (s) => { idleT = s; teken(variant.duration); return idleT; } };
+})();
+</script>
+<script src="top.js"></script>
+</body>
+</html>
